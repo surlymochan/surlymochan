@@ -9,7 +9,7 @@
 
 **AI agents · Harness engineering · Reliable loops & graphs**
 
-<p><img src="https://komarev.com/ghpvc/?username=surlymochan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views counter"> <img src="https://img.shields.io/badge/Pull_Requests-3%2C988-blue?logo=github" alt="Pull Requests: 3,988"> <img src="https://img.shields.io/badge/Commits-10%2C800-green?logo=github" alt="Commits: 10,800"></p>
+<p><img src="https://komarev.com/ghpvc/?username=surlymochan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views counter"> <img src="https://img.shields.io/badge/Pull_Requests-4%2C549-blue?logo=github" alt="Pull Requests: 4,549"> <img src="https://img.shields.io/badge/Commits-12%2C106-green?logo=github" alt="Commits: 12,106"></p>
 
 ## Start Here
 
@@ -69,10 +69,10 @@ Opened and merged PRs across my projects, nibiru-labs and upstream repositories,
 
 Recent merged contributions:
 
+- **[awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents/pull/875)** — Add OpenFlow (executable delivery workflows for AI coding agents).
+- **[awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools/pull/1006)** — Add OpenFlow to Testing and QA.
+- **[senpi](https://github.com/code-yeongyu/senpi/pull/6122)** — verify_api_key takes a region so a Kimi Code key is checked on its regional host.
 - **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1939)** — fall back to live chains when a pinned snapshot has no chain for the agent.
-- **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1932)** — classify the claude-agent weekly subscription limit as failover-eligible.
-- **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1931)** — admit a moved child session via its parent directory.
-- **[agno](https://github.com/agno-agi/agno/pull/11135)** — report MCPTools.connect() outcome and cleanup on CancelledError.
 
 Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent/pulls?q=is%3Apr+author%3Asurlymochan)**, **[OpenBot](https://github.com/nightly-labs/openbot/pulls?q=is%3Apr+author%3Asurlymochan)**, and **[strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk/pulls?q=is%3Apr+author%3Asurlymochan)**. Open pull requests are proposals, not merged features or maintainer roles.
 
