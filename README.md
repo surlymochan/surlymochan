@@ -80,7 +80,7 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **76** across **21** repositories.
+Merged upstream pull requests: **77** across **22** repositories.
 
 **code-yeongyu/senpi**
 
@@ -184,6 +184,10 @@ Merged upstream pull requests: **76** across **21** repositories.
 
 - [awesome-ai-coding-tools#1006](https://github.com/ai-for-developers/awesome-ai-coding-tools/pull/1006) Add OpenFlow to Testing and QA
 
+**BerriAI/litellm**
+
+- [litellm#55719](https://github.com/BerriAI/litellm/pull/55719) fix(auth): disable shared token store when no temp directory is usable
+
 **infiniflow/ragflow**
 
 - [ragflow#21110](https://github.com/infiniflow/ragflow/pull/21110) fix(web): accept null table_column_* fields in dataset settings form
@@ -201,7 +205,7 @@ Merged upstream pull requests: **76** across **21** repositories.
 - [awesome-ai-agents#875](https://github.com/slavakurilyak/awesome-ai-agents/pull/875) Add OpenFlow (executable delivery workflows for AI coding agents)
 
 <details>
-<summary>In review (116)</summary>
+<summary>In review (115)</summary>
 
 - [ag-ui-protocol/ag-ui#3418](https://github.com/ag-ui-protocol/ag-ui/pull/3418) fix(dotnet): preserve approval-wrapped tool calls in AsAGUIMessages
 - [ag-ui-protocol/ag-ui#3389](https://github.com/ag-ui-protocol/ag-ui/pull/3389) fix(langgraph): page get_checkpoint_before_message history walk (#3342)
@@ -227,7 +231,6 @@ Merged upstream pull requests: **76** across **21** repositories.
 - [BerriAI/litellm#53718](https://github.com/BerriAI/litellm/pull/53718) fix(vertex_ai): keep sibling properties in required-only anyOf branches
 - [BerriAI/litellm#53700](https://github.com/BerriAI/litellm/pull/53700) fix(caching): delete Redis keys before memory in DualCache batch delete
 - [BerriAI/litellm#53681](https://github.com/BerriAI/litellm/pull/53681) fix(proxy): forward uploaded video file in video_extension like video_edit
-- [BerriAI/litellm#53546](https://github.com/BerriAI/litellm/pull/53546) fix(responses): preserve speed when converting chat usage to Responses usage
 - [BerriAI/litellm#53523](https://github.com/BerriAI/litellm/pull/53523) fix(gemini): sanitize legacy functions-list tool schemas like tools-list
 - [BerriAI/litellm#53087](https://github.com/BerriAI/litellm/pull/53087) fix(decisions): pass image assets through for azure_ai decision models
 - [BerriAI/litellm#53073](https://github.com/BerriAI/litellm/pull/53073) fix(images): drop response_format for gpt-image image edits
