@@ -205,7 +205,7 @@ Merged upstream pull requests: **77** across **22** repositories.
 - [awesome-ai-agents#875](https://github.com/slavakurilyak/awesome-ai-agents/pull/875) Add OpenFlow (executable delivery workflows for AI coding agents)
 
 <details>
-<summary>In review (115)</summary>
+<summary>In review (117)</summary>
 
 - [ag-ui-protocol/ag-ui#3418](https://github.com/ag-ui-protocol/ag-ui/pull/3418) fix(dotnet): preserve approval-wrapped tool calls in AsAGUIMessages
 - [ag-ui-protocol/ag-ui#3389](https://github.com/ag-ui-protocol/ag-ui/pull/3389) fix(langgraph): page get_checkpoint_before_message history walk (#3342)
@@ -228,6 +228,8 @@ Merged upstream pull requests: **77** across **22** repositories.
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
 - [ARUNAGIRINATHAN-K/ai-agent-registry#494](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry/pull/494) Add OpenFlow to Coding Agents
 - [benchflow-ai/awesome-evals#134](https://github.com/benchflow-ai/awesome-evals/pull/134) Add openflow to eval frameworks and harnesses
+- [BerriAI/litellm#56254](https://github.com/BerriAI/litellm/pull/56254) fix(proxy): forward binary AssemblyAI upload bodies as raw bytes
+- [BerriAI/litellm#56235](https://github.com/BerriAI/litellm/pull/56235) fix(litellm_core_utils): map health check max_tokens to max_output_tokens for responses
 - [BerriAI/litellm#53718](https://github.com/BerriAI/litellm/pull/53718) fix(vertex_ai): keep sibling properties in required-only anyOf branches
 - [BerriAI/litellm#53700](https://github.com/BerriAI/litellm/pull/53700) fix(caching): delete Redis keys before memory in DualCache batch delete
 - [BerriAI/litellm#53681](https://github.com/BerriAI/litellm/pull/53681) fix(proxy): forward uploaded video file in video_extension like video_edit
