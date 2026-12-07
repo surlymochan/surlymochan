@@ -9,7 +9,7 @@
 
 **AI agents · Harness engineering · Reliable loops & graphs**
 
-<p><img src="https://komarev.com/ghpvc/?username=surlymochan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views counter"> <img src="https://img.shields.io/badge/Pull_Requests-4%2C549-blue?logo=github" alt="Pull Requests: 4,549"> <img src="https://img.shields.io/badge/Commits-12%2C106-green?logo=github" alt="Commits: 12,106"></p>
+<p><img src="https://komarev.com/ghpvc/?username=surlymochan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views counter"> <img src="https://img.shields.io/badge/Pull_Requests-4%2C561-blue?logo=github" alt="Pull Requests: 4,561"> <img src="https://img.shields.io/badge/Commits-12%2C506-green?logo=github" alt="Commits: 12,506"></p>
 
 ## Start Here
 
@@ -69,10 +69,10 @@ Opened and merged PRs across my projects, nibiru-labs and upstream repositories,
 
 Recent merged contributions:
 
-- **[awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents/pull/875)** — Add OpenFlow (executable delivery workflows for AI coding agents).
-- **[awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools/pull/1006)** — Add OpenFlow to Testing and QA.
-- **[senpi](https://github.com/code-yeongyu/senpi/pull/6122)** — verify_api_key takes a region so a Kimi Code key is checked on its regional host.
-- **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1939)** — fall back to live chains when a pinned snapshot has no chain for the agent.
+- **[senpi](https://github.com/code-yeongyu/senpi/pull/5914)** — test(coding-agent): skip grep search step when no grep engine is available.
+- **[senpi](https://github.com/code-yeongyu/senpi/pull/6586)** — fix(scripts): read Claude model ids from catalog row id field.
+- **[senpi](https://github.com/code-yeongyu/senpi/pull/6477)** — fix(terminal): clear the auto-reap age after a failed reap; keep a parked reap_failed.
+- **[senpi](https://github.com/code-yeongyu/senpi/pull/6217)** — fix(rpc): refuse move_session copy ids the parser let through (#5930).
 
 Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent/pulls?q=is%3Apr+author%3Asurlymochan)**, **[OpenBot](https://github.com/nightly-labs/openbot/pulls?q=is%3Apr+author%3Asurlymochan)**, and **[strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk/pulls?q=is%3Apr+author%3Asurlymochan)**. Open pull requests are proposals, not merged features or maintainer roles.
 
