@@ -80,10 +80,14 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **78** across **22** repositories.
+Merged upstream pull requests: **82** across **22** repositories.
 
 **code-yeongyu/senpi**
 
+- [senpi#6586](https://github.com/code-yeongyu/senpi/pull/6586) fix(scripts): read Claude model ids from catalog row id field
+- [senpi#6477](https://github.com/code-yeongyu/senpi/pull/6477) fix(terminal): clear the auto-reap age after a failed reap; keep a parked reap_failed
+- [senpi#6217](https://github.com/code-yeongyu/senpi/pull/6217) fix(rpc): refuse move_session copy ids the parser let through (#5930)
+- [senpi#5914](https://github.com/code-yeongyu/senpi/pull/5914) test(coding-agent): skip grep search step when no grep engine is available
 - [senpi#6129](https://github.com/code-yeongyu/senpi/pull/6129) fix(agent): skip a session file that vanishes before its header is read; fail listDir when its directory is removed mid-call
 - [senpi#6122](https://github.com/code-yeongyu/senpi/pull/6122) fix(rpc): verify_api_key takes a region so a Kimi Code key is checked on its regional host
 - [senpi#6118](https://github.com/code-yeongyu/senpi/pull/6118) fix(coding-agent): read process start times in UTC so DST fall-back hours keep live holders (senpi#3067 L1)
@@ -206,7 +210,7 @@ Merged upstream pull requests: **78** across **22** repositories.
 - [awesome-ai-agents#875](https://github.com/slavakurilyak/awesome-ai-agents/pull/875) Add OpenFlow (executable delivery workflows for AI coding agents)
 
 <details>
-<summary>In review (115)</summary>
+<summary>In review (114)</summary>
 
 - [ag-ui-protocol/ag-ui#3418](https://github.com/ag-ui-protocol/ag-ui/pull/3418) fix(dotnet): preserve approval-wrapped tool calls in AsAGUIMessages
 - [ag-ui-protocol/ag-ui#3389](https://github.com/ag-ui-protocol/ag-ui/pull/3389) fix(langgraph): page get_checkpoint_before_message history walk (#3342)
@@ -229,6 +233,9 @@ Merged upstream pull requests: **78** across **22** repositories.
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
 - [ARUNAGIRINATHAN-K/ai-agent-registry#494](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry/pull/494) Add OpenFlow to Coding Agents
 - [benchflow-ai/awesome-evals#134](https://github.com/benchflow-ai/awesome-evals/pull/134) Add openflow to eval frameworks and harnesses
+- [BerriAI/litellm#56832](https://github.com/BerriAI/litellm/pull/56832) fix(proxy): stop /v1/search from crashing on form-encoded JSON bodies
+- [BerriAI/litellm#56820](https://github.com/BerriAI/litellm/pull/56820) fix(vertex_ai): preserve Gemini error metadata on malformed empty responses
+- [BerriAI/litellm#56809](https://github.com/BerriAI/litellm/pull/56809) fix(anthropic): respect custom api_base and chat completions opt-out in thinking routing
 - [BerriAI/litellm#56254](https://github.com/BerriAI/litellm/pull/56254) fix(proxy): forward binary AssemblyAI upload bodies as raw bytes
 - [BerriAI/litellm#53718](https://github.com/BerriAI/litellm/pull/53718) fix(vertex_ai): keep sibling properties in required-only anyOf branches
 - [BerriAI/litellm#53700](https://github.com/BerriAI/litellm/pull/53700) fix(caching): delete Redis keys before memory in DualCache batch delete
@@ -267,18 +274,14 @@ Merged upstream pull requests: **78** across **22** repositories.
 - [code-yeongyu/oh-my-openagent#11075](https://github.com/code-yeongyu/oh-my-openagent/pull/11075) fix(installer-mirror): retry transient GitHub 5xx asset downloads with backoff
 - [code-yeongyu/oh-my-openagent#10955](https://github.com/code-yeongyu/oh-my-openagent/pull/10955) fix(config-migration): report legacy keys that config migrate does not import
 - [code-yeongyu/senpi#7412](https://github.com/code-yeongyu/senpi/pull/7412) fix(coding-agent): allow "/" in host session model ids
-- [code-yeongyu/senpi#6586](https://github.com/code-yeongyu/senpi/pull/6586) fix(scripts): read Claude model ids from catalog row id field
 - [code-yeongyu/senpi#6503](https://github.com/code-yeongyu/senpi/pull/6503) fix(ai): decode JSON-encoded tool arguments for Records, typeless unions and protocol-validated schemas
-- [code-yeongyu/senpi#6477](https://github.com/code-yeongyu/senpi/pull/6477) fix(terminal): clear the auto-reap age after a failed reap; keep a parked reap_failed
 - [code-yeongyu/senpi#6410](https://github.com/code-yeongyu/senpi/pull/6410) fix(coding-agent): refuse sync dequeue/edit of a durable queued input (#4087)
 - [code-yeongyu/senpi#6330](https://github.com/code-yeongyu/senpi/pull/6330) fix(coding-agent): account stickiness follow-ups for anthropic subscription
 - [code-yeongyu/senpi#6320](https://github.com/code-yeongyu/senpi/pull/6320) fix(coding-agent): log rotation follow-ups from #2977
 - [code-yeongyu/senpi#6283](https://github.com/code-yeongyu/senpi/pull/6283) fix(ask-user): gate a partial answer to a multi-question required call
-- [code-yeongyu/senpi#6217](https://github.com/code-yeongyu/senpi/pull/6217) fix(rpc): refuse move_session copy ids the parser let through (#5930)
 - [code-yeongyu/senpi#6205](https://github.com/code-yeongyu/senpi/pull/6205) fix(rpc): clear the close grace timer when dispose throws synchronously; give router registry fakes a closeGraceMs (#5929)
 - [code-yeongyu/senpi#6155](https://github.com/code-yeongyu/senpi/pull/6155) fix(ai): renew Cursor logins through the IDE refresh grant (#2919)
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
-- [code-yeongyu/senpi#5914](https://github.com/code-yeongyu/senpi/pull/5914) test(coding-agent): skip grep search step when no grep engine is available
 - [code-yeongyu/senpi#5517](https://github.com/code-yeongyu/senpi/pull/5517) fix(hooks): skip the trust-state lock when the state file is absent
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
 - [comet-ml/opik#9320](https://github.com/comet-ml/opik/pull/9320) issue-9069 SDK fix: keep function calls and all text in streamed Gemini traces
