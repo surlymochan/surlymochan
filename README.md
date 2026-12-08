@@ -233,8 +233,7 @@ Merged upstream pull requests: **82** across **22** repositories.
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
 - [ARUNAGIRINATHAN-K/ai-agent-registry#494](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry/pull/494) Add OpenFlow to Coding Agents
 - [benchflow-ai/awesome-evals#134](https://github.com/benchflow-ai/awesome-evals/pull/134) Add openflow to eval frameworks and harnesses
-- [BerriAI/litellm#56832](https://github.com/BerriAI/litellm/pull/56832) fix(proxy): stop /v1/search from crashing on form-encoded JSON bodies
-- [BerriAI/litellm#56820](https://github.com/BerriAI/litellm/pull/56820) fix(vertex_ai): preserve Gemini error metadata on malformed empty responses
+- [BerriAI/litellm#57131](https://github.com/BerriAI/litellm/pull/57131) fix(proxy): read managed file and object rows from the writer for access checks
 - [BerriAI/litellm#56809](https://github.com/BerriAI/litellm/pull/56809) fix(anthropic): respect custom api_base and chat completions opt-out in thinking routing
 - [BerriAI/litellm#56254](https://github.com/BerriAI/litellm/pull/56254) fix(proxy): forward binary AssemblyAI upload bodies as raw bytes
 - [BerriAI/litellm#53718](https://github.com/BerriAI/litellm/pull/53718) fix(vertex_ai): keep sibling properties in required-only anyOf branches
@@ -261,7 +260,6 @@ Merged upstream pull requests: **82** across **22** repositories.
 - [code-yeongyu/oh-my-openagent#12706](https://github.com/code-yeongyu/oh-my-openagent/pull/12706) fix(omo-senpi): escalate the device-service bootstrap worker to SIGKILL after the deadline (#12267)
 - [code-yeongyu/oh-my-openagent#12623](https://github.com/code-yeongyu/oh-my-openagent/pull/12623) fix(no-raw-tls): list the omo-native omowright runtime in KNOWN_BUILT_RUNTIMES (#12242)
 - [code-yeongyu/oh-my-openagent#12616](https://github.com/code-yeongyu/oh-my-openagent/pull/12616) fix(utils): logger no longer captures globalThis timers at module load; close #12218 follow-ups
-- [code-yeongyu/oh-my-openagent#12604](https://github.com/code-yeongyu/oh-my-openagent/pull/12604) fix(senpi-task): heal rpc key dir before task host ensure (#12194)
 - [code-yeongyu/oh-my-openagent#12111](https://github.com/code-yeongyu/oh-my-openagent/pull/12111) fix(memory): treat an ESRCH-dead pid without a recorded start identity as dead
 - [code-yeongyu/oh-my-openagent#12070](https://github.com/code-yeongyu/oh-my-openagent/pull/12070) fix(senpi-desktop-service): map unknown interventionWatch values to the unknown sentinel (#11731)
 - [code-yeongyu/oh-my-openagent#12069](https://github.com/code-yeongyu/oh-my-openagent/pull/12069) fix(senpi-task): guard timer unref in host heartbeat teardown (#11714)
@@ -285,6 +283,9 @@ Merged upstream pull requests: **82** across **22** repositories.
 - [code-yeongyu/senpi#5517](https://github.com/code-yeongyu/senpi/pull/5517) fix(hooks): skip the trust-state lock when the state file is absent
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
 - [comet-ml/opik#9320](https://github.com/comet-ml/opik/pull/9320) issue-9069 SDK fix: keep function calls and all text in streamed Gemini traces
+- [crewAIInc/crewAI#10329](https://github.com/crewAIInc/crewAI/pull/10329) fix(artifacts): apply the image format check when saving from file_path
+- [crewAIInc/crewAI#10328](https://github.com/crewAIInc/crewAI/pull/10328) docs(tools): fix QdrantVectorSearchTool README example
+- [crewAIInc/crewAI#10325](https://github.com/crewAIInc/crewAI/pull/10325) fix(crew): isolate manager_llm mutable state in Crew.copy()
 - [crewAIInc/crewAI#8258](https://github.com/crewAIInc/crewAI/pull/8258) fix(schema): keep sibling keys of $ref nodes in resolve_refs
 - [cursor/plugins#1149](https://github.com/cursor/plugins/pull/1149) fix(pstack): pin poteto-mode script devDependencies
 - [cursor/plugins#1148](https://github.com/cursor/plugins/pull/1148) fix(pstack): satisfy strict typecheck in statechart run.ts and CLI tests
@@ -323,7 +324,6 @@ Merged upstream pull requests: **82** across **22** repositories.
 - [run-llama/llama_index#23603](https://github.com/run-llama/llama_index/pull/23603) fix(core): use matching embeddings in EmbeddingRecencyPostprocessor
 - [strands-agents/harness-sdk#5622](https://github.com/strands-agents/harness-sdk/pull/5622) fix(tools): warn when a tool parameter named agent has a non-Agent annotation
 - [strands-agents/harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
-- [strands-agents/harness-sdk#5463](https://github.com/strands-agents/harness-sdk/pull/5463) fix(cli): mirror the 2026-10 model-catalog context windows in FALLBACK_CONTEXT_WINDOWS
 - [topoteretes/cognee#6993](https://github.com/topoteretes/cognee/pull/6993) fix(recall): route Chinese queries in query_router (fixes #6990)
 - [topoteretes/cognee#6797](https://github.com/topoteretes/cognee/pull/6797) fix(settings): drop retired models from settings model picker
 
