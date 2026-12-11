@@ -80,7 +80,7 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **90** across **23** repositories.
+Merged upstream pull requests: **93** across **24** repositories.
 
 **code-yeongyu/senpi**
 
@@ -159,6 +159,8 @@ Merged upstream pull requests: **90** across **23** repositories.
 
 **alvinunreal/oh-my-opencode-slim**
 
+- [oh-my-opencode-slim#2005](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2005) fix(interview): treat an empty patch line as blank context
+- [oh-my-opencode-slim#2003](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2003) fix(skills): exclusions win regardless of list order
 - [oh-my-opencode-slim#2002](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2002) fix(companion): attach the desktop service host so the Companion spawns
 - [oh-my-opencode-slim#2000](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2000) fix(test): skip chmod-based failure tests when run as root
 - [oh-my-opencode-slim#1939](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1939) fix(fallback): fall back to live chains when a pinned snapshot has no chain for the agent (#1927)
@@ -220,9 +222,14 @@ Merged upstream pull requests: **90** across **23** repositories.
 
 - [awesome-ai-agents#875](https://github.com/slavakurilyak/awesome-ai-agents/pull/875) Add OpenFlow (executable delivery workflows for AI coding agents)
 
-<details>
-<summary>In review (111)</summary>
+**strands-agents/harness-sdk**
 
+- [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
+
+<details>
+<summary>In review (123)</summary>
+
+- [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
 - [ag-ui-protocol/ag-ui#3606](https://github.com/ag-ui-protocol/ag-ui/pull/3606) fix(dart): accept multipart tool results in ToolCallResultEvent and ToolMessage
 - [ag-ui-protocol/ag-ui#3605](https://github.com/ag-ui-protocol/ag-ui/pull/3605) fix(dart): reject invalid event sequences in AgUiClient
@@ -245,9 +252,14 @@ Merged upstream pull requests: **90** across **23** repositories.
 - [ag-ui-protocol/ag-ui#3258](https://github.com/ag-ui-protocol/ag-ui/pull/3258) fix(adk-middleware): filter rewound events in adk_events_to_messages
 - [ag-ui-protocol/ag-ui#3241](https://github.com/ag-ui-protocol/ag-ui/pull/3241) fix(client): give interrupts without expiresAt a bounded default expiry
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
+- [alvinunreal/oh-my-opencode-slim#2004](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2004) fix(redact): do not read host:port URLs with @ in path as credentials
 - [ARUNAGIRINATHAN-K/ai-agent-registry#494](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry/pull/494) Add OpenFlow to Coding Agents
 - [benchflow-ai/awesome-evals#134](https://github.com/benchflow-ai/awesome-evals/pull/134) Add openflow to eval frameworks and harnesses
-- [BerriAI/litellm#57769](https://github.com/BerriAI/litellm/pull/57769) fix(responses): keep additional_tools through guardrail write-back fallback
+- [BerriAI/litellm#58067](https://github.com/BerriAI/litellm/pull/58067) fix(router): match wildcard model patterns against the whole name
+- [BerriAI/litellm#58049](https://github.com/BerriAI/litellm/pull/58049) fix(core): honor escaped dots when deleting nested values
+- [BerriAI/litellm#58041](https://github.com/BerriAI/litellm/pull/58041) fix(core): repair tool call arguments truncated inside a string
+- [BerriAI/litellm#58026](https://github.com/BerriAI/litellm/pull/58026) fix(path_utils): accept the filesystem root as a base directory
+- [BerriAI/litellm#58008](https://github.com/BerriAI/litellm/pull/58008) fix(core): keep safe_dumps from raising on mixed type sets
 - [BerriAI/litellm#57131](https://github.com/BerriAI/litellm/pull/57131) fix(proxy): read managed file and object rows from the writer for access checks
 - [BerriAI/litellm#56809](https://github.com/BerriAI/litellm/pull/56809) fix(anthropic): respect custom api_base and chat completions opt-out in thinking routing
 - [BerriAI/litellm#56254](https://github.com/BerriAI/litellm/pull/56254) fix(proxy): forward binary AssemblyAI upload bodies as raw bytes
@@ -285,6 +297,7 @@ Merged upstream pull requests: **90** across **23** repositories.
 - [code-yeongyu/oh-my-openagent#11085](https://github.com/code-yeongyu/oh-my-openagent/pull/11085) fix(omo-senpi): run the init-deep advisor on the first real prompt, not session_start
 - [code-yeongyu/oh-my-openagent#11075](https://github.com/code-yeongyu/oh-my-openagent/pull/11075) fix(installer-mirror): retry transient GitHub 5xx asset downloads with backoff
 - [code-yeongyu/oh-my-openagent#10955](https://github.com/code-yeongyu/oh-my-openagent/pull/10955) fix(config-migration): report legacy keys that config migrate does not import
+- [code-yeongyu/senpi#8518](https://github.com/code-yeongyu/senpi/pull/8518) fix(coding-agent): keep AuthStorage memory matching disk when a write fails
 - [code-yeongyu/senpi#8462](https://github.com/code-yeongyu/senpi/pull/8462) fix(ai): omit empty tools for OpenAI-compatible endpoints that refuse them (#16137)
 - [code-yeongyu/senpi#7412](https://github.com/code-yeongyu/senpi/pull/7412) fix(coding-agent): allow "/" in host session model ids
 - [code-yeongyu/senpi#6503](https://github.com/code-yeongyu/senpi/pull/6503) fix(ai): decode JSON-encoded tool arguments for Records, typeless unions and protocol-validated schemas
@@ -294,6 +307,7 @@ Merged upstream pull requests: **90** across **23** repositories.
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
 - [comet-ml/opik#9320](https://github.com/comet-ml/opik/pull/9320) issue-9069 SDK fix: keep function calls and all text in streamed Gemini traces
+- [crewAIInc/crewAI#10427](https://github.com/crewAIInc/crewAI/pull/10427) fix(files): give FileStream an async read and stop classifying sync streams as async
 - [crewAIInc/crewAI#10329](https://github.com/crewAIInc/crewAI/pull/10329) fix(artifacts): apply the image format check when saving from file_path
 - [crewAIInc/crewAI#10328](https://github.com/crewAIInc/crewAI/pull/10328) docs(tools): fix QdrantVectorSearchTool README example
 - [crewAIInc/crewAI#10325](https://github.com/crewAIInc/crewAI/pull/10325) fix(crew): isolate manager_llm mutable state in Crew.copy()
@@ -331,7 +345,11 @@ Merged upstream pull requests: **90** across **23** repositories.
 - [run-llama/llama_index#23992](https://github.com/run-llama/llama_index/pull/23992) fix(core): let as_retriever kwargs override index defaults
 - [run-llama/llama_index#23603](https://github.com/run-llama/llama_index/pull/23603) fix(core): use matching embeddings in EmbeddingRecencyPostprocessor
 - [strands-agents/harness-sdk#5622](https://github.com/strands-agents/harness-sdk/pull/5622) fix(tools): warn when a tool parameter named agent has a non-Agent annotation
-- [strands-agents/harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
+- [topoteretes/cognee#7132](https://github.com/topoteretes/cognee/pull/7132) fix(retrieval): stop dotted JSON keys overwriting nested keys in BROAD
+- [topoteretes/cognee#7131](https://github.com/topoteretes/cognee/pull/7131) fix(retrieval): keep big integers exact in the BROAD record store
+- [topoteretes/cognee#7125](https://github.com/topoteretes/cognee/pull/7125) fix(chunking): do not split sentences at decimal points
+- [topoteretes/cognee#7123](https://github.com/topoteretes/cognee/pull/7123) fix(temporal): zero-pad years below 1000 in normalized dates
+- [topoteretes/cognee#7121](https://github.com/topoteretes/cognee/pull/7121) fix(ingestion): skip zoned DLT cells that are not real instants
 - [topoteretes/cognee#6993](https://github.com/topoteretes/cognee/pull/6993) fix(recall): route Chinese queries in query_router (fixes #6990)
 - [topoteretes/cognee#6797](https://github.com/topoteretes/cognee/pull/6797) fix(settings): drop retired models from settings model picker
 
