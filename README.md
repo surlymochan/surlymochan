@@ -80,7 +80,7 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **93** across **24** repositories.
+Merged upstream pull requests: **97** across **24** repositories.
 
 **code-yeongyu/senpi**
 
@@ -144,6 +144,20 @@ Merged upstream pull requests: **93** across **24** repositories.
 - [oh-my-openagent#11237](https://github.com/code-yeongyu/oh-my-openagent/pull/11237) feat(hooks): persist Momus review verdicts next to the plan
 - [oh-my-openagent#11228](https://github.com/code-yeongyu/oh-my-openagent/pull/11228) fix(omo-senpi): make init-deep committed mode self-contained
 
+**alvinunreal/oh-my-opencode-slim**
+
+- [oh-my-opencode-slim#2012](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2012) fix(redact): mask authorization credentials regardless of scheme case
+- [oh-my-opencode-slim#2011](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2011) fix(smartfetch): parse quoted and RFC 8187 Content-Disposition filenames
+- [oh-my-opencode-slim#2010](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2010) fix(smartfetch): don't extract headings from fenced code blocks
+- [oh-my-opencode-slim#2007](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2007) fix(interview): apply LF patches to a CRLF spec body
+- [oh-my-opencode-slim#2005](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2005) fix(interview): treat an empty patch line as blank context
+- [oh-my-opencode-slim#2003](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2003) fix(skills): exclusions win regardless of list order
+- [oh-my-opencode-slim#2002](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2002) fix(companion): attach the desktop service host so the Companion spawns
+- [oh-my-opencode-slim#2000](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2000) fix(test): skip chmod-based failure tests when run as root
+- [oh-my-opencode-slim#1939](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1939) fix(fallback): fall back to live chains when a pinned snapshot has no chain for the agent (#1927)
+- [oh-my-opencode-slim#1932](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1932) fix(fallback): classify the claude-agent weekly subscription limit as failover-eligible (#1918)
+- [oh-my-opencode-slim#1931](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1931) fix(v2): admit a moved child session via its parent directory (#1915)
+
 **Apache SkyWalking**
 
 - [skywalking-satellite#292](https://github.com/apache/skywalking-satellite/pull/292) Fix routing key order in OTLP metrics v1 forwarder
@@ -156,16 +170,6 @@ Merged upstream pull requests: **93** across **24** repositories.
 - [skywalking-goapi#99](https://github.com/apache/skywalking-goapi/pull/99) Bump grpc to v1.84.0 and x/net to v0.57.0
 - [skywalking-satellite#289](https://github.com/apache/skywalking-satellite/pull/289) Archive 1.3.0 changelog and start 1.4.0 section
 - [skywalking-rover#220](https://github.com/apache/skywalking-rover/pull/220) Bump up grpc to 1.84.0 to fix CVE-2026-33186
-
-**alvinunreal/oh-my-opencode-slim**
-
-- [oh-my-opencode-slim#2005](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2005) fix(interview): treat an empty patch line as blank context
-- [oh-my-opencode-slim#2003](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2003) fix(skills): exclusions win regardless of list order
-- [oh-my-opencode-slim#2002](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2002) fix(companion): attach the desktop service host so the Companion spawns
-- [oh-my-opencode-slim#2000](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2000) fix(test): skip chmod-based failure tests when run as root
-- [oh-my-opencode-slim#1939](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1939) fix(fallback): fall back to live chains when a pinned snapshot has no chain for the agent (#1927)
-- [oh-my-opencode-slim#1932](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1932) fix(fallback): classify the claude-agent weekly subscription limit as failover-eligible (#1918)
-- [oh-my-opencode-slim#1931](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1931) fix(v2): admit a moved child session via its parent directory (#1915)
 
 **OpenSpec**
 
@@ -227,7 +231,7 @@ Merged upstream pull requests: **93** across **24** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (123)</summary>
+<summary>In review (139)</summary>
 
 - [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
@@ -252,9 +256,17 @@ Merged upstream pull requests: **93** across **24** repositories.
 - [ag-ui-protocol/ag-ui#3258](https://github.com/ag-ui-protocol/ag-ui/pull/3258) fix(adk-middleware): filter rewound events in adk_events_to_messages
 - [ag-ui-protocol/ag-ui#3241](https://github.com/ag-ui-protocol/ag-ui/pull/3241) fix(client): give interrupts without expiresAt a bounded default expiry
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
+- [alvinunreal/oh-my-opencode-slim#2019](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2019) fix(frontmatter): parse frontmatter after a UTF-8 BOM
+- [alvinunreal/oh-my-opencode-slim#2015](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2015) fix(config): trim list-filter entries so exclusions cannot fail open
 - [alvinunreal/oh-my-opencode-slim#2004](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2004) fix(redact): do not read host:port URLs with @ in path as credentials
 - [ARUNAGIRINATHAN-K/ai-agent-registry#494](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry/pull/494) Add OpenFlow to Coding Agents
 - [benchflow-ai/awesome-evals#134](https://github.com/benchflow-ai/awesome-evals/pull/134) Add openflow to eval frameworks and harnesses
+- [BerriAI/litellm#58308](https://github.com/BerriAI/litellm/pull/58308) fix(core): normalize union and mixed-case JSON schema types
+- [BerriAI/litellm#58296](https://github.com/BerriAI/litellm/pull/58296) fix(url-utils): put the route in the path when api_base carries a query
+- [BerriAI/litellm#58275](https://github.com/BerriAI/litellm/pull/58275) fix(router): match service tier timeouts regardless of tier case
+- [BerriAI/litellm#58269](https://github.com/BerriAI/litellm/pull/58269) fix(core): treat a negative token limit as absent
+- [BerriAI/litellm#58256](https://github.com/BerriAI/litellm/pull/58256) fix(core): mask plural and URL credential keys in sensitive data
+- [BerriAI/litellm#58237](https://github.com/BerriAI/litellm/pull/58237) fix(assistants,files): name the actual operation in unsupported provider errors
 - [BerriAI/litellm#58067](https://github.com/BerriAI/litellm/pull/58067) fix(router): match wildcard model patterns against the whole name
 - [BerriAI/litellm#58049](https://github.com/BerriAI/litellm/pull/58049) fix(core): honor escaped dots when deleting nested values
 - [BerriAI/litellm#58041](https://github.com/BerriAI/litellm/pull/58041) fix(core): repair tool call arguments truncated inside a string
@@ -297,6 +309,7 @@ Merged upstream pull requests: **93** across **24** repositories.
 - [code-yeongyu/oh-my-openagent#11085](https://github.com/code-yeongyu/oh-my-openagent/pull/11085) fix(omo-senpi): run the init-deep advisor on the first real prompt, not session_start
 - [code-yeongyu/oh-my-openagent#11075](https://github.com/code-yeongyu/oh-my-openagent/pull/11075) fix(installer-mirror): retry transient GitHub 5xx asset downloads with backoff
 - [code-yeongyu/oh-my-openagent#10955](https://github.com/code-yeongyu/oh-my-openagent/pull/10955) fix(config-migration): report legacy keys that config migrate does not import
+- [code-yeongyu/senpi#8547](https://github.com/code-yeongyu/senpi/pull/8547) fix(coding-agent): title the process with APP_COMMAND so OSC 7577 resume reports match
 - [code-yeongyu/senpi#8518](https://github.com/code-yeongyu/senpi/pull/8518) fix(coding-agent): keep AuthStorage memory matching disk when a write fails
 - [code-yeongyu/senpi#8462](https://github.com/code-yeongyu/senpi/pull/8462) fix(ai): omit empty tools for OpenAI-compatible endpoints that refuse them (#16137)
 - [code-yeongyu/senpi#7412](https://github.com/code-yeongyu/senpi/pull/7412) fix(coding-agent): allow "/" in host session model ids
@@ -307,6 +320,13 @@ Merged upstream pull requests: **93** across **24** repositories.
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
 - [comet-ml/opik#9320](https://github.com/comet-ml/opik/pull/9320) issue-9069 SDK fix: keep function calls and all text in streamed Gemini traces
+- [crewAIInc/crewAI#10482](https://github.com/crewAIInc/crewAI/pull/10482) fix(converter): extract first JSON object instead of greedy brace match
+- [crewAIInc/crewAI#10481](https://github.com/crewAIInc/crewAI/pull/10481) fix(tasks): preserve explicit TaskOutput summary
+- [crewAIInc/crewAI#10480](https://github.com/crewAIInc/crewAI/pull/10480) fix(tools): reject non-positive line_count in FileReadTool
+- [crewAIInc/crewAI#10475](https://github.com/crewAIInc/crewAI/pull/10475) fix(llm): honor Retry-After from response header mappings
+- [crewAIInc/crewAI#10474](https://github.com/crewAIInc/crewAI/pull/10474) fix(cache): key tool results by (tool, input) pair
+- [crewAIInc/crewAI#10471](https://github.com/crewAIInc/crewAI/pull/10471) fix(artifacts): guess kind past a BOM or leading comment
+- [crewAIInc/crewAI#10469](https://github.com/crewAIInc/crewAI/pull/10469) fix(artifacts): unwrap longer and tilde code fences
 - [crewAIInc/crewAI#10427](https://github.com/crewAIInc/crewAI/pull/10427) fix(files): give FileStream an async read and stop classifying sync streams as async
 - [crewAIInc/crewAI#10329](https://github.com/crewAIInc/crewAI/pull/10329) fix(artifacts): apply the image format check when saving from file_path
 - [crewAIInc/crewAI#10328](https://github.com/crewAIInc/crewAI/pull/10328) docs(tools): fix QdrantVectorSearchTool README example
