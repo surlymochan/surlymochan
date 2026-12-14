@@ -9,7 +9,7 @@
 
 **AI agents · Harness engineering · Reliable loops & graphs**
 
-<p><img src="https://komarev.com/ghpvc/?username=surlymochan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views counter"> <img src="https://img.shields.io/badge/Pull_Requests-4%2C561-blue?logo=github" alt="Pull Requests: 4,561"> <img src="https://img.shields.io/badge/Commits-12%2C506-green?logo=github" alt="Commits: 12,506"></p>
+<p><img src="https://komarev.com/ghpvc/?username=surlymochan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views counter"> <img src="https://img.shields.io/badge/Pull_Requests-4%2C646-blue?logo=github" alt="Pull Requests: 4,646"> <img src="https://img.shields.io/badge/Commits-12%2C887-green?logo=github" alt="Commits: 12,887"></p>
 
 ## Start Here
 
@@ -69,10 +69,10 @@ Opened and merged PRs across my projects, nibiru-labs and upstream repositories,
 
 Recent merged contributions:
 
-- **[senpi](https://github.com/code-yeongyu/senpi/pull/5914)** — test(coding-agent): skip grep search step when no grep engine is available.
-- **[senpi](https://github.com/code-yeongyu/senpi/pull/6586)** — fix(scripts): read Claude model ids from catalog row id field.
-- **[senpi](https://github.com/code-yeongyu/senpi/pull/6477)** — fix(terminal): clear the auto-reap age after a failed reap; keep a parked reap_failed.
-- **[senpi](https://github.com/code-yeongyu/senpi/pull/6217)** — fix(rpc): refuse move_session copy ids the parser let through (#5930).
+- **[oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent/pull/12623)** — fix(no-raw-tls): list the omo-native omowright runtime in KNOWN_BUILT_RUNTIMES (#12242).
+- **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2024)** — fix(smartfetch): count CJK characters in wordCount.
+- **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2023)** — fix(doctor): escape env values in config strings like the loader.
+- **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2004)** — fix(redact): do not read host:port URLs with @ in path as credentials.
 
 Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent/pulls?q=is%3Apr+author%3Asurlymochan)**, **[OpenBot](https://github.com/nightly-labs/openbot/pulls?q=is%3Apr+author%3Asurlymochan)**, and **[strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk/pulls?q=is%3Apr+author%3Asurlymochan)**. Open pull requests are proposals, not merged features or maintainer roles.
 
