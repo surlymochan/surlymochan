@@ -80,7 +80,7 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **108** across **24** repositories.
+Merged upstream pull requests: **116** across **25** repositories.
 
 **code-yeongyu/senpi**
 
@@ -125,6 +125,8 @@ Merged upstream pull requests: **108** across **24** repositories.
 
 **alvinunreal/oh-my-opencode-slim**
 
+- [oh-my-opencode-slim#2038](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2038) fix(package-root): read the owned manifest when it starts with a UTF-8 BOM
+- [oh-my-opencode-slim#2037](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2037) fix(tui-state): drop malformed model/session records when parsing snapshots
 - [oh-my-opencode-slim#2035](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2035) fix(config): reject whitespace-only model in provider/model IDs
 - [oh-my-opencode-slim#2034](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2034) fix(reflect): only treat whole tokens as --sessions/--last flags
 - [oh-my-opencode-slim#2029](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2029) fix(interview): locate state blocks without lowercased-copy indices
@@ -182,6 +184,14 @@ Merged upstream pull requests: **108** across **24** repositories.
 - [skywalking-satellite#289](https://github.com/apache/skywalking-satellite/pull/289) Archive 1.3.0 changelog and start 1.4.0 section
 - [skywalking-rover#220](https://github.com/apache/skywalking-rover/pull/220) Bump up grpc to 1.84.0 to fix CVE-2026-33186
 
+**crewAIInc/crewAI**
+
+- [crewAI#10618](https://github.com/crewAIInc/crewAI/pull/10618) fix(rag): strip UTF-8 BOM in CSV and inline JSON loaders
+- [crewAI#10609](https://github.com/crewAIInc/crewAI/pull/10609) fix(tools): exclude output archive from itself in FileCompressorTool
+- [crewAI#10607](https://github.com/crewAIInc/crewAI/pull/10607) fix(tools): raise on HTTP errors in WebPageLoader instead of ingesting error pages
+- [crewAI#10553](https://github.com/crewAIInc/crewAI/pull/10553) fix(rag): decode percent-encoded credentials in MySQL/Postgres loader URIs
+- [crewAI#10552](https://github.com/crewAIInc/crewAI/pull/10552) fix(tools): keep ArxivPaperTool PDF filenames within the 255-byte limit
+
 **OpenSpec**
 
 - [OpenSpec#2120](https://github.com/Fission-AI/OpenSpec/pull/2120) fix(new-change): name the configured schema in the progress line
@@ -189,16 +199,17 @@ Merged upstream pull requests: **108** across **24** repositories.
 - [OpenSpec#2114](https://github.com/Fission-AI/OpenSpec/pull/2114) fix(verify): match REMOVED baselines by exact normalized name
 - [OpenSpec#2103](https://github.com/Fission-AI/OpenSpec/pull/2103) fix(security): replace fast-glob with tinyglobby to drop braces
 
-**nightly-labs/openbot**
-
-- [openbot#2577](https://github.com/nightly-labs/openbot/pull/2577) Read inline triple-backtick code as text in Live Activities
-- [openbot#2576](https://github.com/nightly-labs/openbot/pull/2576) Keep emoji whole when a Live Activity cuts a code span
-- [openbot#2578](https://github.com/nightly-labs/openbot/pull/2578) Report an MCP sign-in that cannot start
-
 **comet-ml/opik**
 
+- [opik#9320](https://github.com/comet-ml/opik/pull/9320) issue-9069 SDK fix: keep function calls and all text in streamed Gemini traces
 - [opik#9278](https://github.com/comet-ml/opik/pull/9278) issue-8590 SDK fix: accept repeated identical JSON objects in TS LLM-judge parser
 - [opik#9271](https://github.com/comet-ml/opik/pull/9271) issue-8868 SDK fix: treat blank OPIK_API_KEY as unconfigured
+
+**openbot-hub/openbot**
+
+- [openbot#2577](https://github.com/openbot-hub/openbot/pull/2577) Read inline triple-backtick code as text in Live Activities
+- [openbot#2576](https://github.com/openbot-hub/openbot/pull/2576) Keep emoji whole when a Live Activity cuts a code span
+- [openbot#2578](https://github.com/openbot-hub/openbot/pull/2578) Report an MCP sign-in that cannot start
 
 **Jenqyang/Awesome-AI-Agents**
 
@@ -242,7 +253,7 @@ Merged upstream pull requests: **108** across **24** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (139)</summary>
+<summary>In review (148)</summary>
 
 - [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
@@ -267,8 +278,6 @@ Merged upstream pull requests: **108** across **24** repositories.
 - [ag-ui-protocol/ag-ui#3258](https://github.com/ag-ui-protocol/ag-ui/pull/3258) fix(adk-middleware): filter rewound events in adk_events_to_messages
 - [ag-ui-protocol/ag-ui#3241](https://github.com/ag-ui-protocol/ag-ui/pull/3241) fix(client): give interrupts without expiresAt a bounded default expiry
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
-- [alvinunreal/oh-my-opencode-slim#2038](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2038) fix(package-root): read the owned manifest when it starts with a UTF-8 BOM
-- [alvinunreal/oh-my-opencode-slim#2037](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2037) fix(tui-state): drop malformed model/session records when parsing snapshots
 - [alvinunreal/oh-my-opencode-slim#2030](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2030) fix(compat): keep empty arguments on the cmd.exe shim command line
 - [alvinunreal/oh-my-opencode-slim#2026](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2026) fix(config): don't resolve Object.prototype members as agent aliases
 - [alvinunreal/oh-my-opencode-slim#2025](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2025) fix(cli): don't claim file plugin entries that only contain the package name
@@ -288,7 +297,6 @@ Merged upstream pull requests: **108** across **24** repositories.
 - [BerriAI/litellm#58026](https://github.com/BerriAI/litellm/pull/58026) fix(path_utils): accept the filesystem root as a base directory
 - [BerriAI/litellm#58008](https://github.com/BerriAI/litellm/pull/58008) fix(core): keep safe_dumps from raising on mixed type sets
 - [BerriAI/litellm#57131](https://github.com/BerriAI/litellm/pull/57131) fix(proxy): read managed file and object rows from the writer for access checks
-- [BerriAI/litellm#56809](https://github.com/BerriAI/litellm/pull/56809) fix(anthropic): respect custom api_base and chat completions opt-out in thinking routing
 - [BerriAI/litellm#56254](https://github.com/BerriAI/litellm/pull/56254) fix(proxy): forward binary AssemblyAI upload bodies as raw bytes
 - [BerriAI/litellm#53718](https://github.com/BerriAI/litellm/pull/53718) fix(vertex_ai): keep sibling properties in required-only anyOf branches
 - [BerriAI/litellm#53700](https://github.com/BerriAI/litellm/pull/53700) fix(caching): delete Redis keys before memory in DualCache batch delete
@@ -334,9 +342,21 @@ Merged upstream pull requests: **108** across **24** repositories.
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#10366](https://github.com/comet-ml/opik/pull/10366) NA SDK fix: return None for malformed API key attributes instead of raising
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
-- [comet-ml/opik#9320](https://github.com/comet-ml/opik/pull/9320) issue-9069 SDK fix: keep function calls and all text in streamed Gemini traces
-- [crewAIInc/crewAI#10553](https://github.com/crewAIInc/crewAI/pull/10553) fix(rag): decode percent-encoded credentials in MySQL/Postgres loader URIs
-- [crewAIInc/crewAI#10552](https://github.com/crewAIInc/crewAI/pull/10552) fix(tools): keep ArxivPaperTool PDF filenames within the 255-byte limit
+- [crewAIInc/crewAI#10633](https://github.com/crewAIInc/crewAI/pull/10633) fix(config): merge dict values from nested config instead of dropping sub-keys
+- [crewAIInc/crewAI#10631](https://github.com/crewAIInc/crewAI/pull/10631) fix(cli): don't corrupt binary files in tree_find_and_replace
+- [crewAIInc/crewAI#10629](https://github.com/crewAIInc/crewAI/pull/10629) fix(serialization): propagate exclude into nested models and dicts
+- [crewAIInc/crewAI#10627](https://github.com/crewAIInc/crewAI/pull/10627) fix(training-converter): keep sign, leading-dot and exponent when parsing float fields
+- [crewAIInc/crewAI#10617](https://github.com/crewAIInc/crewAI/pull/10617) fix(tools): normalize SerperDevTool search_type before processing results
+- [crewAIInc/crewAI#10616](https://github.com/crewAIInc/crewAI/pull/10616) fix(tools): do not strip filesystem root in DirectoryReadTool
+- [crewAIInc/crewAI#10606](https://github.com/crewAIInc/crewAI/pull/10606) fix(tools): keep chunker overlap within chunk_size
+- [crewAIInc/crewAI#10595](https://github.com/crewAIInc/crewAI/pull/10595) fix(tools): match RAG file extensions case-insensitively
+- [crewAIInc/crewAI#10594](https://github.com/crewAIInc/crewAI/pull/10594) fix(converter): extract first JSON object instead of greedy brace match
+- [crewAIInc/crewAI#10593](https://github.com/crewAIInc/crewAI/pull/10593) fix(tasks): preserve explicit TaskOutput summary
+- [crewAIInc/crewAI#10592](https://github.com/crewAIInc/crewAI/pull/10592) fix(tools): reject non-positive line_count in FileReadTool
+- [crewAIInc/crewAI#10584](https://github.com/crewAIInc/crewAI/pull/10584) fix(llm): honor Retry-After from response header mappings
+- [crewAIInc/crewAI#10583](https://github.com/crewAIInc/crewAI/pull/10583) fix(cache): key tool results by (tool, input) pair
+- [crewAIInc/crewAI#10582](https://github.com/crewAIInc/crewAI/pull/10582) fix(rag): preserve code samples in MDXLoader cleanup
+- [crewAIInc/crewAI#10578](https://github.com/crewAIInc/crewAI/pull/10578) fix(cli): parse .env comments, export prefix, and empty values correctly
 - [crewAIInc/crewAI#10471](https://github.com/crewAIInc/crewAI/pull/10471) fix(artifacts): guess kind past a BOM or leading comment
 - [crewAIInc/crewAI#10469](https://github.com/crewAIInc/crewAI/pull/10469) fix(artifacts): unwrap longer and tilde code fences
 - [crewAIInc/crewAI#10427](https://github.com/crewAIInc/crewAI/pull/10427) fix(files): give FileStream an async read and stop classifying sync streams as async
@@ -350,16 +370,16 @@ Merged upstream pull requests: **108** across **24** repositories.
 - [jamesmurdza/awesome-ai-devtools#1256](https://github.com/jamesmurdza/awesome-ai-devtools/pull/1256) Add OpenFlow to Configuration & Context Management
 - [mahseema/awesome-ai-tools#2543](https://github.com/mahseema/awesome-ai-tools/pull/2543) Add Openflow to Code
 - [modelcontextprotocol/typescript-sdk#3050](https://github.com/modelcontextprotocol/typescript-sdk/pull/3050) fix(core): expand RFC 6570 list and multi-variable expressions correctly
-- [nightly-labs/openbot#4383](https://github.com/nightly-labs/openbot/pull/4383) test(auth-api): refuse two account migrations with the same number
-- [nightly-labs/openbot#4382](https://github.com/nightly-labs/openbot/pull/4382) fix(dev): run the pre-commit checks when OpenBot is in a subdirectory
-- [nightly-labs/openbot#4381](https://github.com/nightly-labs/openbot/pull/4381) fix(dev): bind the dev stack to loopback unless --lan is passed
-- [nightly-labs/openbot#3786](https://github.com/nightly-labs/openbot/pull/3786) fix(backend): re-read a spent usage reading before its reset
-- [nightly-labs/openbot#3686](https://github.com/nightly-labs/openbot/pull/3686) Fail the Gemini turn when Google answers with an account verification prompt
 - [NousResearch/hermes-agent#141789](https://github.com/NousResearch/hermes-agent/pull/141789) fix(agent): retry disabled Anthropic fast mode at standard speed
 - [NousResearch/hermes-agent#141743](https://github.com/NousResearch/hermes-agent/pull/141743) fix(desktop): resolve remote previews without local filesystem state
 - [NousResearch/hermes-agent#141739](https://github.com/NousResearch/hermes-agent/pull/141739) fix(sessions): omit hidden context from prompt-only exports
 - [NousResearch/hermes-agent#139572](https://github.com/NousResearch/hermes-agent/pull/139572) fix(doctor): fail when gateway process or A2A port is down
 - [NousResearch/hermes-agent#135709](https://github.com/NousResearch/hermes-agent/pull/135709) fix(dingtalk): ship python-socks so the stream websocket can use a SOCKS proxy
+- [openbot-hub/openbot#4383](https://github.com/openbot-hub/openbot/pull/4383) test(auth-api): refuse two account migrations with the same number
+- [openbot-hub/openbot#4382](https://github.com/openbot-hub/openbot/pull/4382) fix(dev): run the pre-commit checks when OpenBot is in a subdirectory
+- [openbot-hub/openbot#4381](https://github.com/openbot-hub/openbot/pull/4381) fix(dev): bind the dev stack to loopback unless --lan is passed
+- [openbot-hub/openbot#3786](https://github.com/openbot-hub/openbot/pull/3786) fix(backend): re-read a spent usage reading before its reset
+- [openbot-hub/openbot#3686](https://github.com/openbot-hub/openbot/pull/3686) Fail the Gemini turn when Google answers with an account verification prompt
 - [openclaw/openclaw#177754](https://github.com/openclaw/openclaw/pull/177754) fix(memory): report unexpected loss of remote file watching
 - [openclaw/openclaw#176558](https://github.com/openclaw/openclaw/pull/176558) fix(irc): SecretRef IRC passwords fail validation and service-only NickServ overrides skip the inherited ref
 - [openclaw/openclaw#175933](https://github.com/openclaw/openclaw/pull/175933) docs(macos): explain the Bun local-network and Git prompts on first launch
