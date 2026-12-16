@@ -80,10 +80,11 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **116** across **25** repositories.
+Merged upstream pull requests: **123** across **25** repositories.
 
 **code-yeongyu/senpi**
 
+- [senpi#6320](https://github.com/code-yeongyu/senpi/pull/6320) fix(coding-agent): log rotation follow-ups from #2977
 - [senpi#6155](https://github.com/code-yeongyu/senpi/pull/6155) fix(ai): renew Cursor logins through the IDE refresh grant (#2919)
 - [senpi#6410](https://github.com/code-yeongyu/senpi/pull/6410) fix(coding-agent): refuse sync dequeue/edit of a durable queued input (#4087)
 - [senpi#6330](https://github.com/code-yeongyu/senpi/pull/6330) fix(coding-agent): account stickiness follow-ups for anthropic subscription
@@ -151,6 +152,7 @@ Merged upstream pull requests: **116** across **25** repositories.
 
 **code-yeongyu/oh-my-openagent**
 
+- [oh-my-openagent#13311](https://github.com/code-yeongyu/oh-my-openagent/pull/13311) test(senpi-task): fail the tripwire marker test fast naming the hung stage
 - [oh-my-openagent#12623](https://github.com/code-yeongyu/oh-my-openagent/pull/12623) fix(no-raw-tls): list the omo-native omowright runtime in KNOWN_BUILT_RUNTIMES (#12242)
 - [oh-my-openagent#11077](https://github.com/code-yeongyu/oh-my-openagent/pull/11077) fix(omo-native): warn on broken catalog cache for proxy blocks and name keyed ids missing from the catalog
 - [oh-my-openagent#13075](https://github.com/code-yeongyu/oh-my-openagent/pull/13075) fix(thread): send remote open_session on a short-lived connection
@@ -186,6 +188,11 @@ Merged upstream pull requests: **116** across **25** repositories.
 
 **crewAIInc/crewAI**
 
+- [crewAI#10741](https://github.com/crewAIInc/crewAI/pull/10741) fix(tools): exclude hidden content in WebPageLoader
+- [crewAI#10739](https://github.com/crewAIInc/crewAI/pull/10739) fix(tools): validate YouTube host in YoutubeChannelLoader
+- [crewAI#10730](https://github.com/crewAIInc/crewAI/pull/10730) fix(tools): only treat http(s) sources as URLs in SourceContent
+- [crewAI#10728](https://github.com/crewAIInc/crewAI/pull/10728) fix(tools): reject negative max_files in DirectoryLoader
+- [crewAI#10686](https://github.com/crewAIInc/crewAI/pull/10686) fix(tools): strip UTF-8 BOM in TextFileLoader
 - [crewAI#10618](https://github.com/crewAIInc/crewAI/pull/10618) fix(rag): strip UTF-8 BOM in CSV and inline JSON loaders
 - [crewAI#10609](https://github.com/crewAIInc/crewAI/pull/10609) fix(tools): exclude output archive from itself in FileCompressorTool
 - [crewAI#10607](https://github.com/crewAIInc/crewAI/pull/10607) fix(tools): raise on HTTP errors in WebPageLoader instead of ingesting error pages
@@ -253,7 +260,7 @@ Merged upstream pull requests: **116** across **25** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (148)</summary>
+<summary>In review (161)</summary>
 
 - [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
@@ -314,7 +321,6 @@ Merged upstream pull requests: **116** across **25** repositories.
 - [code-yeongyu/oh-my-openagent#13377](https://github.com/code-yeongyu/oh-my-openagent/pull/13377) fix(release): gate publish on the pinned device service being served (#13062)
 - [code-yeongyu/oh-my-openagent#13321](https://github.com/code-yeongyu/oh-my-openagent/pull/13321) fix(omo-opencode): credential lock home Windows rooted-path check and real Windows run
 - [code-yeongyu/oh-my-openagent#13320](https://github.com/code-yeongyu/oh-my-openagent/pull/13320) fix(senpi-task): report the restart-needed engine refusal on the resume path
-- [code-yeongyu/oh-my-openagent#13311](https://github.com/code-yeongyu/oh-my-openagent/pull/13311) test(senpi-task): fail the tripwire marker test fast naming the hung stage
 - [code-yeongyu/oh-my-openagent#13115](https://github.com/code-yeongyu/oh-my-openagent/pull/13115) fix(senpi-task): name the designated models when the host cannot hold the chain
 - [code-yeongyu/oh-my-openagent#13088](https://github.com/code-yeongyu/oh-my-openagent/pull/13088) fix(senpi-task): designated-chain follow-ups from #12761 review (#12778)
 - [code-yeongyu/oh-my-openagent#12802](https://github.com/code-yeongyu/oh-my-openagent/pull/12802) fix(telemetry-core): compare spool file identity as bigints so a Windows swap is not read as the same file (#12462)
@@ -336,12 +342,26 @@ Merged upstream pull requests: **116** across **25** repositories.
 - [code-yeongyu/senpi#8462](https://github.com/code-yeongyu/senpi/pull/8462) fix(ai): omit empty tools for OpenAI-compatible endpoints that refuse them (#16137)
 - [code-yeongyu/senpi#7412](https://github.com/code-yeongyu/senpi/pull/7412) fix(coding-agent): allow "/" in host session model ids
 - [code-yeongyu/senpi#6503](https://github.com/code-yeongyu/senpi/pull/6503) fix(ai): decode JSON-encoded tool arguments for Records, typeless unions and protocol-validated schemas
-- [code-yeongyu/senpi#6320](https://github.com/code-yeongyu/senpi/pull/6320) fix(coding-agent): log rotation follow-ups from #2977
 - [code-yeongyu/senpi#6283](https://github.com/code-yeongyu/senpi/pull/6283) fix(ask-user): gate a partial answer to a multi-question required call
 - [code-yeongyu/senpi#6205](https://github.com/code-yeongyu/senpi/pull/6205) fix(rpc): clear the close grace timer when dispose throws synchronously; give router registry fakes a closeGraceMs (#5929)
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#10366](https://github.com/comet-ml/opik/pull/10366) NA SDK fix: return None for malformed API key attributes instead of raising
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#10726](https://github.com/crewAIInc/crewAI/pull/10726) fix(tools): keep same-site absolute nav links in DocsSiteLoader
+- [crewAIInc/crewAI#10709](https://github.com/crewAIInc/crewAI/pull/10709) fix(tools): make RAG chunk ids unique per document and position
+- [crewAIInc/crewAI#10707](https://github.com/crewAIInc/crewAI/pull/10707) fix(tools): accept Shorts and live URLs in YoutubeVideoLoader
+- [crewAIInc/crewAI#10705](https://github.com/crewAIInc/crewAI/pull/10705) fix(tools): strip .git suffix in GithubLoader repository name
+- [crewAIInc/crewAI#10703](https://github.com/crewAIInc/crewAI/pull/10703) fix(tools): include attribute values in XMLLoader content
+- [crewAIInc/crewAI#10684](https://github.com/crewAIInc/crewAI/pull/10684) fix(tools): match file extensions case-insensitively in DataTypes
+- [crewAIInc/crewAI#10681](https://github.com/crewAIInc/crewAI/pull/10681) fix(tools): strip trailing MDX import without final newline
+- [crewAIInc/crewAI#10679](https://github.com/crewAIInc/crewAI/pull/10679) fix(tools): include table cell text in DOCXLoader content
+- [crewAIInc/crewAI#10672](https://github.com/crewAIInc/crewAI/pull/10672) fix(tools): strip UTF-8 BOM in inline notebook loader
+- [crewAIInc/crewAI#10668](https://github.com/crewAIInc/crewAI/pull/10668) fix(schema): keep sibling keys of $ref nodes in resolve_refs
+- [crewAIInc/crewAI#10667](https://github.com/crewAIInc/crewAI/pull/10667) fix(tools): keep duplicate-header columns in CSV loader
+- [crewAIInc/crewAI#10661](https://github.com/crewAIInc/crewAI/pull/10661) fix(utilities): don't re-interpolate inserted values in interpolate_only
+- [crewAIInc/crewAI#10660](https://github.com/crewAIInc/crewAI/pull/10660) fix(tools): allow HyperbrowserLoadTool env-only construction
+- [crewAIInc/crewAI#10659](https://github.com/crewAIInc/crewAI/pull/10659) fix(tools): allow ScrapflyScrapeWebsiteTool env-only construction
+- [crewAIInc/crewAI#10658](https://github.com/crewAIInc/crewAI/pull/10658) fix(tools): make LinkupSearchTool structured output usable
 - [crewAIInc/crewAI#10633](https://github.com/crewAIInc/crewAI/pull/10633) fix(config): merge dict values from nested config instead of dropping sub-keys
 - [crewAIInc/crewAI#10631](https://github.com/crewAIInc/crewAI/pull/10631) fix(cli): don't corrupt binary files in tree_find_and_replace
 - [crewAIInc/crewAI#10629](https://github.com/crewAIInc/crewAI/pull/10629) fix(serialization): propagate exclude into nested models and dicts
