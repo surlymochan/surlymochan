@@ -80,7 +80,7 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **123** across **25** repositories.
+Merged upstream pull requests: **126** across **25** repositories.
 
 **code-yeongyu/senpi**
 
@@ -173,6 +173,21 @@ Merged upstream pull requests: **123** across **25** repositories.
 - [oh-my-openagent#11237](https://github.com/code-yeongyu/oh-my-openagent/pull/11237) feat(hooks): persist Momus review verdicts next to the plan
 - [oh-my-openagent#11228](https://github.com/code-yeongyu/oh-my-openagent/pull/11228) fix(omo-senpi): make init-deep committed mode self-contained
 
+**crewAIInc/crewAI**
+
+- [crewAI#10741](https://github.com/crewAIInc/crewAI/pull/10741) fix(tools): exclude hidden content in WebPageLoader
+- [crewAI#10739](https://github.com/crewAIInc/crewAI/pull/10739) fix(tools): validate YouTube host in YoutubeChannelLoader
+- [crewAI#10730](https://github.com/crewAIInc/crewAI/pull/10730) fix(tools): only treat http(s) sources as URLs in SourceContent
+- [crewAI#10728](https://github.com/crewAIInc/crewAI/pull/10728) fix(tools): reject negative max_files in DirectoryLoader
+- [crewAI#10726](https://github.com/crewAIInc/crewAI/pull/10726) fix(tools): keep same-site absolute nav links in DocsSiteLoader
+- [crewAI#10707](https://github.com/crewAIInc/crewAI/pull/10707) fix(tools): accept Shorts and live URLs in YoutubeVideoLoader
+- [crewAI#10686](https://github.com/crewAIInc/crewAI/pull/10686) fix(tools): strip UTF-8 BOM in TextFileLoader
+- [crewAI#10618](https://github.com/crewAIInc/crewAI/pull/10618) fix(rag): strip UTF-8 BOM in CSV and inline JSON loaders
+- [crewAI#10609](https://github.com/crewAIInc/crewAI/pull/10609) fix(tools): exclude output archive from itself in FileCompressorTool
+- [crewAI#10607](https://github.com/crewAIInc/crewAI/pull/10607) fix(tools): raise on HTTP errors in WebPageLoader instead of ingesting error pages
+- [crewAI#10553](https://github.com/crewAIInc/crewAI/pull/10553) fix(rag): decode percent-encoded credentials in MySQL/Postgres loader URIs
+- [crewAI#10552](https://github.com/crewAIInc/crewAI/pull/10552) fix(tools): keep ArxivPaperTool PDF filenames within the 255-byte limit
+
 **Apache SkyWalking**
 
 - [skywalking-satellite#292](https://github.com/apache/skywalking-satellite/pull/292) Fix routing key order in OTLP metrics v1 forwarder
@@ -186,18 +201,12 @@ Merged upstream pull requests: **123** across **25** repositories.
 - [skywalking-satellite#289](https://github.com/apache/skywalking-satellite/pull/289) Archive 1.3.0 changelog and start 1.4.0 section
 - [skywalking-rover#220](https://github.com/apache/skywalking-rover/pull/220) Bump up grpc to 1.84.0 to fix CVE-2026-33186
 
-**crewAIInc/crewAI**
+**comet-ml/opik**
 
-- [crewAI#10741](https://github.com/crewAIInc/crewAI/pull/10741) fix(tools): exclude hidden content in WebPageLoader
-- [crewAI#10739](https://github.com/crewAIInc/crewAI/pull/10739) fix(tools): validate YouTube host in YoutubeChannelLoader
-- [crewAI#10730](https://github.com/crewAIInc/crewAI/pull/10730) fix(tools): only treat http(s) sources as URLs in SourceContent
-- [crewAI#10728](https://github.com/crewAIInc/crewAI/pull/10728) fix(tools): reject negative max_files in DirectoryLoader
-- [crewAI#10686](https://github.com/crewAIInc/crewAI/pull/10686) fix(tools): strip UTF-8 BOM in TextFileLoader
-- [crewAI#10618](https://github.com/crewAIInc/crewAI/pull/10618) fix(rag): strip UTF-8 BOM in CSV and inline JSON loaders
-- [crewAI#10609](https://github.com/crewAIInc/crewAI/pull/10609) fix(tools): exclude output archive from itself in FileCompressorTool
-- [crewAI#10607](https://github.com/crewAIInc/crewAI/pull/10607) fix(tools): raise on HTTP errors in WebPageLoader instead of ingesting error pages
-- [crewAI#10553](https://github.com/crewAIInc/crewAI/pull/10553) fix(rag): decode percent-encoded credentials in MySQL/Postgres loader URIs
-- [crewAI#10552](https://github.com/crewAIInc/crewAI/pull/10552) fix(tools): keep ArxivPaperTool PDF filenames within the 255-byte limit
+- [opik#10366](https://github.com/comet-ml/opik/pull/10366) NA SDK fix: return None for malformed API key attributes instead of raising
+- [opik#9320](https://github.com/comet-ml/opik/pull/9320) issue-9069 SDK fix: keep function calls and all text in streamed Gemini traces
+- [opik#9278](https://github.com/comet-ml/opik/pull/9278) issue-8590 SDK fix: accept repeated identical JSON objects in TS LLM-judge parser
+- [opik#9271](https://github.com/comet-ml/opik/pull/9271) issue-8868 SDK fix: treat blank OPIK_API_KEY as unconfigured
 
 **OpenSpec**
 
@@ -205,12 +214,6 @@ Merged upstream pull requests: **123** across **25** repositories.
 - [OpenSpec#2116](https://github.com/Fission-AI/OpenSpec/pull/2116) perf(cli): load ora only when a spinner is shown
 - [OpenSpec#2114](https://github.com/Fission-AI/OpenSpec/pull/2114) fix(verify): match REMOVED baselines by exact normalized name
 - [OpenSpec#2103](https://github.com/Fission-AI/OpenSpec/pull/2103) fix(security): replace fast-glob with tinyglobby to drop braces
-
-**comet-ml/opik**
-
-- [opik#9320](https://github.com/comet-ml/opik/pull/9320) issue-9069 SDK fix: keep function calls and all text in streamed Gemini traces
-- [opik#9278](https://github.com/comet-ml/opik/pull/9278) issue-8590 SDK fix: accept repeated identical JSON objects in TS LLM-judge parser
-- [opik#9271](https://github.com/comet-ml/opik/pull/9271) issue-8868 SDK fix: treat blank OPIK_API_KEY as unconfigured
 
 **openbot-hub/openbot**
 
@@ -260,7 +263,7 @@ Merged upstream pull requests: **123** across **25** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (161)</summary>
+<summary>In review (177)</summary>
 
 - [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
@@ -345,11 +348,27 @@ Merged upstream pull requests: **123** across **25** repositories.
 - [code-yeongyu/senpi#6283](https://github.com/code-yeongyu/senpi/pull/6283) fix(ask-user): gate a partial answer to a multi-question required call
 - [code-yeongyu/senpi#6205](https://github.com/code-yeongyu/senpi/pull/6205) fix(rpc): clear the close grace timer when dispose throws synchronously; give router registry fakes a closeGraceMs (#5929)
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
-- [comet-ml/opik#10366](https://github.com/comet-ml/opik/pull/10366) NA SDK fix: return None for malformed API key attributes instead of raising
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
-- [crewAIInc/crewAI#10726](https://github.com/crewAIInc/crewAI/pull/10726) fix(tools): keep same-site absolute nav links in DocsSiteLoader
-- [crewAIInc/crewAI#10709](https://github.com/crewAIInc/crewAI/pull/10709) fix(tools): make RAG chunk ids unique per document and position
-- [crewAIInc/crewAI#10707](https://github.com/crewAIInc/crewAI/pull/10707) fix(tools): accept Shorts and live URLs in YoutubeVideoLoader
+- [crewAIInc/crewAI#10825](https://github.com/crewAIInc/crewAI/pull/10825) fix(tools): keep merged chunks within chunk_size in RecursiveCharacterTextSplitter
+- [crewAIInc/crewAI#10823](https://github.com/crewAIInc/crewAI/pull/10823) fix(tools): honor timeout kwarg in load_from_url instead of hard-coding 30s
+- [crewAIInc/crewAI#10821](https://github.com/crewAIInc/crewAI/pull/10821) fix(tools): drop non-finite floats and coerce keys in sanitize_metadata_for_chromadb
+- [crewAIInc/crewAI#10819](https://github.com/crewAIInc/crewAI/pull/10819) fix(tools): length-prefix source in generate_doc_id to avoid boundary collisions
+- [crewAIInc/crewAI#10814](https://github.com/crewAIInc/crewAI/pull/10814) fix(rag): forward loader kwargs in RAG.add instead of dropping them
+- [crewAIInc/crewAI#10812](https://github.com/crewAIInc/crewAI/pull/10812) fix(rag): scope chunk ids to document and position in RAG.add
+- [crewAIInc/crewAI#10810](https://github.com/crewAIInc/crewAI/pull/10810) fix(tools): fall back to body when DocsSiteLoader landmark is empty
+- [crewAIInc/crewAI#10808](https://github.com/crewAIInc/crewAI/pull/10808) fix(tools): report parse_error for NaN/Infinity in JSONLoader
+- [crewAIInc/crewAI#10799](https://github.com/crewAIInc/crewAI/pull/10799) fix(tools): drop None inside list metadata in sanitize_metadata_for_chromadb
+- [crewAIInc/crewAI#10797](https://github.com/crewAIInc/crewAI/pull/10797) fix(tools): report parse_error for inline non-XML in XMLLoader
+- [crewAIInc/crewAI#10795](https://github.com/crewAIInc/crewAI/pull/10795) fix(tools): match docs as a whole label/segment in DataTypes
+- [crewAIInc/crewAI#10793](https://github.com/crewAIInc/crewAI/pull/10793) fix(tools): accept routed GitHub URL forms in GithubLoader
+- [crewAIInc/crewAI#10782](https://github.com/crewAIInc/crewAI/pull/10782) fix(tools): strip BOM in MDXLoader so leading imports are removed
+- [crewAIInc/crewAI#10780](https://github.com/crewAIInc/crewAI/pull/10780) fix(tools): reject non-positive chunk_size and negative chunk_overlap
+- [crewAIInc/crewAI#10778](https://github.com/crewAIInc/crewAI/pull/10778) fix(tools): render extra CSV fields instead of the None restkey
+- [crewAIInc/crewAI#10776](https://github.com/crewAIInc/crewAI/pull/10776) fix(tools): treat string extension filters as one extension in DirectoryLoader
+- [crewAIInc/crewAI#10774](https://github.com/crewAIInc/crewAI/pull/10774) fix(tools): exclude aria-hidden case variants in WebPageLoader
+- [crewAIInc/crewAI#10772](https://github.com/crewAIInc/crewAI/pull/10772) fix(tools): reject negative max_videos in YoutubeChannelLoader
+- [crewAIInc/crewAI#10770](https://github.com/crewAIInc/crewAI/pull/10770) fix(tools): reject lookalike hosts in YoutubeVideoLoader
+- [crewAIInc/crewAI#10768](https://github.com/crewAIInc/crewAI/pull/10768) fix(tools): route YouTube URLs to the video/channel data types
 - [crewAIInc/crewAI#10705](https://github.com/crewAIInc/crewAI/pull/10705) fix(tools): strip .git suffix in GithubLoader repository name
 - [crewAIInc/crewAI#10703](https://github.com/crewAIInc/crewAI/pull/10703) fix(tools): include attribute values in XMLLoader content
 - [crewAIInc/crewAI#10684](https://github.com/crewAIInc/crewAI/pull/10684) fix(tools): match file extensions case-insensitively in DataTypes
