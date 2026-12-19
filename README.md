@@ -264,7 +264,7 @@ Merged upstream pull requests: **127** across **25** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (178)</summary>
+<summary>In review (206)</summary>
 
 - [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
@@ -315,7 +315,6 @@ Merged upstream pull requests: **127** across **25** repositories.
 - [BerriAI/litellm#53523](https://github.com/BerriAI/litellm/pull/53523) fix(gemini): sanitize legacy functions-list tool schemas like tools-list
 - [BerriAI/litellm#53087](https://github.com/BerriAI/litellm/pull/53087) fix(decisions): pass image assets through for azure_ai decision models
 - [BerriAI/litellm#53073](https://github.com/BerriAI/litellm/pull/53073) fix(images): drop response_format for gpt-image image edits
-- [BerriAI/litellm#52537](https://github.com/BerriAI/litellm/pull/52537) fix(token_counter): do not upscale short side in resize_image_high_res
 - [BerriAI/litellm#52531](https://github.com/BerriAI/litellm/pull/52531) fix(fal_ai): raise BadRequestError for image edits with no input image
 - [BerriAI/litellm#52503](https://github.com/BerriAI/litellm/pull/52503) fix(langfuse): preserve prompt label and version in Langfuse logging
 - [BerriAI/litellm#52475](https://github.com/BerriAI/litellm/pull/52475) fix(proxy): refuse callback delete when the config file also lists it
@@ -345,6 +344,35 @@ Merged upstream pull requests: **127** across **25** repositories.
 - [code-yeongyu/senpi#6205](https://github.com/code-yeongyu/senpi/pull/6205) fix(rpc): clear the close grace timer when dispose throws synchronously; give router registry fakes a closeGraceMs (#5929)
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11008](https://github.com/crewAIInc/crewAI/pull/11008) fix(security): validate uuid_str eagerly in Fingerprint.from_dict
+- [crewAIInc/crewAI#11007](https://github.com/crewAIInc/crewAI/pull/11007) fix(tools): collapse wrapped whitespace in arXiv title/author text
+- [crewAIInc/crewAI#11006](https://github.com/crewAIInc/crewAI/pull/11006) fix(utilities): raise on unbalanced RWLock release instead of corrupting state
+- [crewAIInc/crewAI#11005](https://github.com/crewAIInc/crewAI/pull/11005) fix(tools): trim whitespace from env-configured provider base URLs
+- [crewAIInc/crewAI#11000](https://github.com/crewAIInc/crewAI/pull/11000) fix(usage): coerce non-finite and negative token counts to zero
+- [crewAIInc/crewAI#10998](https://github.com/crewAIInc/crewAI/pull/10998) fix(project): tag container types in memoize cache keys
+- [crewAIInc/crewAI#10996](https://github.com/crewAIInc/crewAI/pull/10996) fix(utilities): honor max_length in sanitize_tool_name for small limits
+- [crewAIInc/crewAI#10994](https://github.com/crewAIInc/crewAI/pull/10994) fix(serialization): deterministic dict keys and frozenset support in to_serializable
+- [crewAIInc/crewAI#10990](https://github.com/crewAIInc/crewAI/pull/10990) fix(knowledge): validate KnowledgeConfig results_limit and score_threshold
+- [crewAIInc/crewAI#10989](https://github.com/crewAIInc/crewAI/pull/10989) fix(knowledge): handle UTF-8 BOM in file knowledge sources
+- [crewAIInc/crewAI#10988](https://github.com/crewAIInc/crewAI/pull/10988) fix(tools): exclude inline-style hidden content in WebPageLoader
+- [crewAIInc/crewAI#10986](https://github.com/crewAIInc/crewAI/pull/10986) fix(tools): keep ToolCollection name lookup in sync after all mutations
+- [crewAIInc/crewAI#10976](https://github.com/crewAIInc/crewAI/pull/10976) fix(tools): report no files for empty directories in DirectoryReadTool
+- [crewAIInc/crewAI#10975](https://github.com/crewAIInc/crewAI/pull/10975) fix(knowledge): make SourceHelper.get_source work with default metadata
+- [crewAIInc/crewAI#10974](https://github.com/crewAIInc/crewAI/pull/10974) fix(knowledge): use absolute string file paths as-is in knowledge sources
+- [crewAIInc/crewAI#10973](https://github.com/crewAIInc/crewAI/pull/10973) fix(tools): preserve empty subdirectories in FileCompressorTool zip output
+- [crewAIInc/crewAI#10940](https://github.com/crewAIInc/crewAI/pull/10940) fix(tools): reject lookalike hosts in YoutubeVideoLoader
+- [crewAIInc/crewAI#10938](https://github.com/crewAIInc/crewAI/pull/10938) fix(knowledge): render JSON scalars as true/false/null in JSONKnowledgeSource
+- [crewAIInc/crewAI#10936](https://github.com/crewAIInc/crewAI/pull/10936) fix(knowledge): validate chunk_size/chunk_overlap on knowledge sources
+- [crewAIInc/crewAI#10933](https://github.com/crewAIInc/crewAI/pull/10933) fix(tools): accept .git-suffixed repository URLs in GithubLoader
+- [crewAIInc/crewAI#10932](https://github.com/crewAIInc/crewAI/pull/10932) fix(utilities): extract first JSON object in handle_partial_json instead of greedy brace match
+- [crewAIInc/crewAI#10930](https://github.com/crewAIInc/crewAI/pull/10930) fix(tools): reject negative max_videos in YoutubeChannelLoader
+- [crewAIInc/crewAI#10929](https://github.com/crewAIInc/crewAI/pull/10929) fix(utilities): interpolate placeholders in a single pass in interpolate_only
+- [crewAIInc/crewAI#10927](https://github.com/crewAIInc/crewAI/pull/10927) fix(tools): handle root and empty directories in DirectoryReadTool
+- [crewAIInc/crewAI#10917](https://github.com/crewAIInc/crewAI/pull/10917) fix(tools): render CSV fields beyond the header instead of None list repr
+- [crewAIInc/crewAI#10915](https://github.com/crewAIInc/crewAI/pull/10915) fix(tools): honor line_count=0 in FileReadTool instead of reading whole file
+- [crewAIInc/crewAI#10913](https://github.com/crewAIInc/crewAI/pull/10913) fix(tools): strip MDX import at end of file without trailing newline
+- [crewAIInc/crewAI#10911](https://github.com/crewAIInc/crewAI/pull/10911) fix(tools): forward db_uri query params in MySQLLoader
+- [crewAIInc/crewAI#10903](https://github.com/crewAIInc/crewAI/pull/10903) fix(tools): detect http(s) URLs by scheme in VisionTool
 - [crewAIInc/crewAI#10901](https://github.com/crewAIInc/crewAI/pull/10901) fix(tools): return every generated image in DallETool when n > 1
 - [crewAIInc/crewAI#10899](https://github.com/crewAIInc/crewAI/pull/10899) fix(tools): forward db_uri query params in PostgresLoader
 - [crewAIInc/crewAI#10897](https://github.com/crewAIInc/crewAI/pull/10897) fix(tools): label OCR image data URIs with the file's media type
