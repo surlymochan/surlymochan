@@ -264,7 +264,7 @@ Merged upstream pull requests: **127** across **25** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (206)</summary>
+<summary>In review (225)</summary>
 
 - [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
@@ -303,7 +303,6 @@ Merged upstream pull requests: **127** across **25** repositories.
 - [BerriAI/litellm#58256](https://github.com/BerriAI/litellm/pull/58256) fix(core): mask plural and URL credential keys in sensitive data
 - [BerriAI/litellm#58237](https://github.com/BerriAI/litellm/pull/58237) fix(assistants,files): name the actual operation in unsupported provider errors
 - [BerriAI/litellm#58067](https://github.com/BerriAI/litellm/pull/58067) fix(router): match wildcard model patterns against the whole name
-- [BerriAI/litellm#58049](https://github.com/BerriAI/litellm/pull/58049) fix(core): honor escaped dots when deleting nested values
 - [BerriAI/litellm#58041](https://github.com/BerriAI/litellm/pull/58041) fix(core): repair tool call arguments truncated inside a string
 - [BerriAI/litellm#58026](https://github.com/BerriAI/litellm/pull/58026) fix(path_utils): accept the filesystem root as a base directory
 - [BerriAI/litellm#58008](https://github.com/BerriAI/litellm/pull/58008) fix(core): keep safe_dumps from raising on mixed type sets
@@ -344,6 +343,26 @@ Merged upstream pull requests: **127** across **25** repositories.
 - [code-yeongyu/senpi#6205](https://github.com/code-yeongyu/senpi/pull/6205) fix(rpc): clear the close grace timer when dispose throws synchronously; give router registry fakes a closeGraceMs (#5929)
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11067](https://github.com/crewAIInc/crewAI/pull/11067) fix(skills): skip non-object cache metadata in list_cached
+- [crewAIInc/crewAI#11066](https://github.com/crewAIInc/crewAI/pull/11066) fix(state): reject negative checkpoint retention limits
+- [crewAIInc/crewAI#11065](https://github.com/crewAIInc/crewAI/pull/11065) fix(tools): RememberTool says nothing was saved for empty contents
+- [crewAIInc/crewAI#11064](https://github.com/crewAIInc/crewAI/pull/11064) fix(skills): coerce YAML scalar metadata values to strings
+- [crewAIInc/crewAI#11055](https://github.com/crewAIInc/crewAI/pull/11055) fix(tools): treat malformed hit_cache keys as cache misses
+- [crewAIInc/crewAI#11052](https://github.com/crewAIInc/crewAI/pull/11052) fix(artifacts): keep LocalArtifactStore paths inside its root
+- [crewAIInc/crewAI#11050](https://github.com/crewAIInc/crewAI/pull/11050) fix(core): treat non-object settings.json as corrupt
+- [crewAIInc/crewAI#11048](https://github.com/crewAIInc/crewAI/pull/11048) fix(mcp): treat an empty tool allowlist as allow-nothing
+- [crewAIInc/crewAI#11045](https://github.com/crewAIInc/crewAI/pull/11045) fix(flow): reject empty or_/and_ conditions
+- [crewAIInc/crewAI#11043](https://github.com/crewAIInc/crewAI/pull/11043) fix(i18n): validate prompt file structure at load
+- [crewAIInc/crewAI#11041](https://github.com/crewAIInc/crewAI/pull/11041) fix(core): ignore blank CREWAI_STORAGE_DIR
+- [crewAIInc/crewAI#11039](https://github.com/crewAIInc/crewAI/pull/11039) fix(core): treat non-object user-data JSON as corrupt
+- [crewAIInc/crewAI#11036](https://github.com/crewAIInc/crewAI/pull/11036) fix(memory): resolve dot segments in scope paths
+- [crewAIInc/crewAI#11035](https://github.com/crewAIInc/crewAI/pull/11035) fix(core): expire version cache with a future timestamp
+- [crewAIInc/crewAI#11034](https://github.com/crewAIInc/crewAI/pull/11034) fix(utilities): reject non-positive max_rpm
+- [crewAIInc/crewAI#11033](https://github.com/crewAIInc/crewAI/pull/11033) fix(security): route SecurityConfig.from_dict through fingerprint validation
+- [crewAIInc/crewAI#11016](https://github.com/crewAIInc/crewAI/pull/11016) fix(files): resolve azure_openai to Azure provider constraints
+- [crewAIInc/crewAI#11014](https://github.com/crewAIInc/crewAI/pull/11014) fix(files): keep metrics metadata from breaking structured logging
+- [crewAIInc/crewAI#11012](https://github.com/crewAIInc/crewAI/pull/11012) fix(security): redact absolute path in validate_directory_path error
+- [crewAIInc/crewAI#11010](https://github.com/crewAIInc/crewAI/pull/11010) fix(files): keep duplicate filenames in normalize_input_files
 - [crewAIInc/crewAI#11008](https://github.com/crewAIInc/crewAI/pull/11008) fix(security): validate uuid_str eagerly in Fingerprint.from_dict
 - [crewAIInc/crewAI#11007](https://github.com/crewAIInc/crewAI/pull/11007) fix(tools): collapse wrapped whitespace in arXiv title/author text
 - [crewAIInc/crewAI#11006](https://github.com/crewAIInc/crewAI/pull/11006) fix(utilities): raise on unbalanced RWLock release instead of corrupting state
