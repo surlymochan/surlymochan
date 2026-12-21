@@ -80,7 +80,7 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **127** across **25** repositories.
+Merged upstream pull requests: **131** across **26** repositories.
 
 **code-yeongyu/senpi**
 
@@ -176,6 +176,9 @@ Merged upstream pull requests: **127** across **25** repositories.
 
 **crewAIInc/crewAI**
 
+- [crewAI#11143](https://github.com/crewAIInc/crewAI/pull/11143) fix(openai): validate timeout/retry/token limits in OpenAICompletion
+- [crewAI#11141](https://github.com/crewAIInc/crewAI/pull/11141) fix(rag): validate VoyageAI retry/timeout/dimension limits
+- [crewAI#11134](https://github.com/crewAIInc/crewAI/pull/11134) fix(skills): tolerate UTF-8 BOM in SKILL.md frontmatter
 - [crewAI#10741](https://github.com/crewAIInc/crewAI/pull/10741) fix(tools): exclude hidden content in WebPageLoader
 - [crewAI#10739](https://github.com/crewAIInc/crewAI/pull/10739) fix(tools): validate YouTube host in YoutubeChannelLoader
 - [crewAI#10730](https://github.com/crewAIInc/crewAI/pull/10730) fix(tools): only treat http(s) sources as URLs in SourceContent
@@ -255,6 +258,10 @@ Merged upstream pull requests: **127** across **25** repositories.
 
 - [openclaw#177871](https://github.com/openclaw/openclaw/pull/177871) fix(ai): preserve compatible reasoning in follow-up requests
 
+**rohitg00/awesome-claude-code-toolkit**
+
+- [awesome-claude-code-toolkit#874](https://github.com/rohitg00/awesome-claude-code-toolkit/pull/874) Add openflow to the Ecosystem table
+
 **slavakurilyak/awesome-ai-agents**
 
 - [awesome-ai-agents#875](https://github.com/slavakurilyak/awesome-ai-agents/pull/875) Add OpenFlow (executable delivery workflows for AI coding agents)
@@ -264,7 +271,7 @@ Merged upstream pull requests: **127** across **25** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (225)</summary>
+<summary>In review (244)</summary>
 
 - [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
@@ -343,6 +350,26 @@ Merged upstream pull requests: **127** across **25** repositories.
 - [code-yeongyu/senpi#6205](https://github.com/code-yeongyu/senpi/pull/6205) fix(rpc): clear the close grace timer when dispose throws synchronously; give router registry fakes a closeGraceMs (#5929)
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11161](https://github.com/crewAIInc/crewAI/pull/11161) fix(core): normalize AMP origins before comparing trust
+- [crewAIInc/crewAI#11160](https://github.com/crewAIInc/crewAI/pull/11160) fix(utilities): raise InvalidRefError for non-string declarative refs
+- [crewAIInc/crewAI#11159](https://github.com/crewAIInc/crewAI/pull/11159) fix(events): treat duplicate Depends on one handler as a single edge
+- [crewAIInc/crewAI#11158](https://github.com/crewAIInc/crewAI/pull/11158) fix(tools): refuse DTD declarations in XMLLoader instead of expanding entities
+- [crewAIInc/crewAI#11144](https://github.com/crewAIInc/crewAI/pull/11144) fix(mcp): ignore leading BOM and require ASCII retry digits in SSE parser
+- [crewAIInc/crewAI#11132](https://github.com/crewAIInc/crewAI/pull/11132) fix(state): reject path separators in checkpoint parent_id
+- [crewAIInc/crewAI#11129](https://github.com/crewAIInc/crewAI/pull/11129) fix(events): isolate inline handlers in scoped_handlers()
+- [crewAIInc/crewAI#11127](https://github.com/crewAIInc/crewAI/pull/11127) fix(crew): keep external context tasks in Crew.copy()
+- [crewAIInc/crewAI#11123](https://github.com/crewAIInc/crewAI/pull/11123) fix(agent): make max_retry_limit a per-task budget
+- [crewAIInc/crewAI#11121](https://github.com/crewAIInc/crewAI/pull/11121) fix(converter): reject non-positive max_attempts
+- [crewAIInc/crewAI#11119](https://github.com/crewAIInc/crewAI/pull/11119) fix(rag): validate WatsonX batch/concurrency/retry limits
+- [crewAIInc/crewAI#11117](https://github.com/crewAIInc/crewAI/pull/11117) fix(files): reject non-positive read_chunks chunk_size
+- [crewAIInc/crewAI#11115](https://github.com/crewAIInc/crewAI/pull/11115) fix(task): reject negative guardrail_max_retries
+- [crewAIInc/crewAI#11113](https://github.com/crewAIInc/crewAI/pull/11113) fix(files): reject non-positive cleanup max_concurrency
+- [crewAIInc/crewAI#11111](https://github.com/crewAIInc/crewAI/pull/11111) fix(reasoning): treat non-object plan JSON as text fallback
+- [crewAIInc/crewAI#11109](https://github.com/crewAIInc/crewAI/pull/11109) fix(flow): reject non-positive max_method_calls
+- [crewAIInc/crewAI#11076](https://github.com/crewAIInc/crewAI/pull/11076) fix(flow): treat non-object pending feedback JSON as absent
+- [crewAIInc/crewAI#11075](https://github.com/crewAIInc/crewAI/pull/11075) fix(a2a): reject non-positive timeout and max_turns in client config
+- [crewAIInc/crewAI#11074](https://github.com/crewAIInc/crewAI/pull/11074) fix(evaluation): only return JSON objects from extract_json_from_llm_response
+- [crewAIInc/crewAI#11073](https://github.com/crewAIInc/crewAI/pull/11073) fix(agent): reject non-positive PlanningConfig max_attempts and step_timeout
 - [crewAIInc/crewAI#11067](https://github.com/crewAIInc/crewAI/pull/11067) fix(skills): skip non-object cache metadata in list_cached
 - [crewAIInc/crewAI#11066](https://github.com/crewAIInc/crewAI/pull/11066) fix(state): reject negative checkpoint retention limits
 - [crewAIInc/crewAI#11065](https://github.com/crewAIInc/crewAI/pull/11065) fix(tools): RememberTool says nothing was saved for empty contents
@@ -472,7 +499,6 @@ Merged upstream pull requests: **127** across **25** repositories.
 - [openclaw/openclaw#177754](https://github.com/openclaw/openclaw/pull/177754) fix(memory): report unexpected loss of remote file watching
 - [openclaw/openclaw#176558](https://github.com/openclaw/openclaw/pull/176558) fix(irc): SecretRef IRC passwords fail validation and service-only NickServ overrides skip the inherited ref
 - [RoggeOhta/awesome-codex-cli#487](https://github.com/RoggeOhta/awesome-codex-cli/pull/487) Add openflow to Cross-Agent Tools
-- [rohitg00/awesome-claude-code-toolkit#874](https://github.com/rohitg00/awesome-claude-code-toolkit/pull/874) Add openflow to the Ecosystem table
 - [run-llama/llama_index#24807](https://github.com/run-llama/llama_index/pull/24807) fix(core): keep modern Nodes in MultiModalRetrieverEvaluator
 - [run-llama/llama_index#24513](https://github.com/run-llama/llama_index/pull/24513) fix(postgres): make metadata EQ filters type-strict and handle NaN
 - [run-llama/llama_index#24512](https://github.com/run-llama/llama_index/pull/24512) fix(postgres): compare 64-bit integer filters exactly instead of via float64
