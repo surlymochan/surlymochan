@@ -80,7 +80,7 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **131** across **26** repositories.
+Merged upstream pull requests: **135** across **26** repositories.
 
 **code-yeongyu/senpi**
 
@@ -127,6 +127,10 @@ Merged upstream pull requests: **131** across **26** repositories.
 
 **alvinunreal/oh-my-opencode-slim**
 
+- [oh-my-opencode-slim#2030](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2030) fix(compat): keep empty arguments on the cmd.exe shim command line
+- [oh-my-opencode-slim#2026](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2026) fix(config): don't resolve Object.prototype members as agent aliases
+- [oh-my-opencode-slim#2025](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2025) fix(cli): don't claim file plugin entries that only contain the package name
+- [oh-my-opencode-slim#2022](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2022) fix(paths): ignore whitespace-only/relative XDG dirs, preserve absolute paths verbatim
 - [oh-my-opencode-slim#2038](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2038) fix(package-root): read the owned manifest when it starts with a UTF-8 BOM
 - [oh-my-opencode-slim#2037](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2037) fix(tui-state): drop malformed model/session records when parsing snapshots
 - [oh-my-opencode-slim#2035](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2035) fix(config): reject whitespace-only model in provider/model IDs
@@ -271,7 +275,7 @@ Merged upstream pull requests: **131** across **26** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (244)</summary>
+<summary>In review (254)</summary>
 
 - [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
@@ -296,10 +300,6 @@ Merged upstream pull requests: **131** across **26** repositories.
 - [ag-ui-protocol/ag-ui#3258](https://github.com/ag-ui-protocol/ag-ui/pull/3258) fix(adk-middleware): filter rewound events in adk_events_to_messages
 - [ag-ui-protocol/ag-ui#3241](https://github.com/ag-ui-protocol/ag-ui/pull/3241) fix(client): give interrupts without expiresAt a bounded default expiry
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
-- [alvinunreal/oh-my-opencode-slim#2030](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2030) fix(compat): keep empty arguments on the cmd.exe shim command line
-- [alvinunreal/oh-my-opencode-slim#2026](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2026) fix(config): don't resolve Object.prototype members as agent aliases
-- [alvinunreal/oh-my-opencode-slim#2025](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2025) fix(cli): don't claim file plugin entries that only contain the package name
-- [alvinunreal/oh-my-opencode-slim#2022](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2022) fix(paths): ignore whitespace-only/relative XDG dirs, preserve absolute paths verbatim
 - [ARUNAGIRINATHAN-K/ai-agent-registry#494](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry/pull/494) Add OpenFlow to Coding Agents
 - [benchflow-ai/awesome-evals#134](https://github.com/benchflow-ai/awesome-evals/pull/134) Add openflow to eval frameworks and harnesses
 - [BerriAI/litellm#58422](https://github.com/BerriAI/litellm/pull/58422) fix(core): treat non-finite float env values as unset
@@ -350,6 +350,20 @@ Merged upstream pull requests: **131** across **26** repositories.
 - [code-yeongyu/senpi#6205](https://github.com/code-yeongyu/senpi/pull/6205) fix(rpc): clear the close grace timer when dispose throws synchronously; give router registry fakes a closeGraceMs (#5929)
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11261](https://github.com/crewAIInc/crewAI/pull/11261) fix(rag): disambiguate lossy Chroma collection names with a hash suffix
+- [crewAIInc/crewAI#11259](https://github.com/crewAIInc/crewAI/pull/11259) fix(a2a): do not duplicate result text from history and artifact
+- [crewAIInc/crewAI#11257](https://github.com/crewAIInc/crewAI/pull/11257) fix(crew): set up agents in replay() like kickoff() does
+- [crewAIInc/crewAI#11256](https://github.com/crewAIInc/crewAI/pull/11256) fix(crew): do not reuse previous inputs on an input-less kickoff
+- [crewAIInc/crewAI#11245](https://github.com/crewAIInc/crewAI/pull/11245) fix: pass last sync output as default context to async tasks
+- [crewAIInc/crewAI#11244](https://github.com/crewAIInc/crewAI/pull/11244) fix(memory): oversample shallow recall before private filtering
+- [crewAIInc/crewAI#11243](https://github.com/crewAIInc/crewAI/pull/11243) fix: stop leaking crew task_callback into tasks
+- [crewAIInc/crewAI#11242](https://github.com/crewAIInc/crewAI/pull/11242) fix(knowledge): stop source chunks accumulating across add() calls
+- [crewAIInc/crewAI#11237](https://github.com/crewAIInc/crewAI/pull/11237) fix(mcp): call external HTTPS tools by their original server name
+- [crewAIInc/crewAI#11232](https://github.com/crewAIInc/crewAI/pull/11232) fix(core): stop OTLP encoder hanging on IntEnum span attributes
+- [crewAIInc/crewAI#11225](https://github.com/crewAIInc/crewAI/pull/11225) fix(a2a): return empty page for unknown list_tasks cursor and honor history_length=0
+- [crewAIInc/crewAI#11224](https://github.com/crewAIInc/crewAI/pull/11224) fix(parser): only treat line-start Final Answer as the finish marker
+- [crewAIInc/crewAI#11223](https://github.com/crewAIInc/crewAI/pull/11223) fix(memory): drop unbuilt lazy storage on assignment and close replaced backends
+- [crewAIInc/crewAI#11222](https://github.com/crewAIInc/crewAI/pull/11222) fix(events): track sync handler futures so flush() waits for them
 - [crewAIInc/crewAI#11161](https://github.com/crewAIInc/crewAI/pull/11161) fix(core): normalize AMP origins before comparing trust
 - [crewAIInc/crewAI#11160](https://github.com/crewAIInc/crewAI/pull/11160) fix(utilities): raise InvalidRefError for non-string declarative refs
 - [crewAIInc/crewAI#11159](https://github.com/crewAIInc/crewAI/pull/11159) fix(events): treat duplicate Depends on one handler as a single edge
