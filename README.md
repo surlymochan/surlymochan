@@ -275,7 +275,7 @@ Merged upstream pull requests: **135** across **26** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (254)</summary>
+<summary>In review (273)</summary>
 
 - [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
@@ -314,14 +314,12 @@ Merged upstream pull requests: **135** across **26** repositories.
 - [BerriAI/litellm#58026](https://github.com/BerriAI/litellm/pull/58026) fix(path_utils): accept the filesystem root as a base directory
 - [BerriAI/litellm#58008](https://github.com/BerriAI/litellm/pull/58008) fix(core): keep safe_dumps from raising on mixed type sets
 - [BerriAI/litellm#57131](https://github.com/BerriAI/litellm/pull/57131) fix(proxy): read managed file and object rows from the writer for access checks
-- [BerriAI/litellm#56254](https://github.com/BerriAI/litellm/pull/56254) fix(proxy): forward binary AssemblyAI upload bodies as raw bytes
 - [BerriAI/litellm#53718](https://github.com/BerriAI/litellm/pull/53718) fix(vertex_ai): keep sibling properties in required-only anyOf branches
 - [BerriAI/litellm#53700](https://github.com/BerriAI/litellm/pull/53700) fix(caching): delete Redis keys before memory in DualCache batch delete
 - [BerriAI/litellm#53681](https://github.com/BerriAI/litellm/pull/53681) fix(proxy): forward uploaded video file in video_extension like video_edit
 - [BerriAI/litellm#53523](https://github.com/BerriAI/litellm/pull/53523) fix(gemini): sanitize legacy functions-list tool schemas like tools-list
 - [BerriAI/litellm#53087](https://github.com/BerriAI/litellm/pull/53087) fix(decisions): pass image assets through for azure_ai decision models
 - [BerriAI/litellm#53073](https://github.com/BerriAI/litellm/pull/53073) fix(images): drop response_format for gpt-image image edits
-- [BerriAI/litellm#52531](https://github.com/BerriAI/litellm/pull/52531) fix(fal_ai): raise BadRequestError for image edits with no input image
 - [BerriAI/litellm#52503](https://github.com/BerriAI/litellm/pull/52503) fix(langfuse): preserve prompt label and version in Langfuse logging
 - [BerriAI/litellm#52475](https://github.com/BerriAI/litellm/pull/52475) fix(proxy): refuse callback delete when the config file also lists it
 - [bradAGI/awesome-cli-coding-agents#516](https://github.com/bradAGI/awesome-cli-coding-agents/pull/516) Add openflow to Orchestrators & autonomous loops
@@ -350,6 +348,28 @@ Merged upstream pull requests: **135** across **26** repositories.
 - [code-yeongyu/senpi#6205](https://github.com/code-yeongyu/senpi/pull/6205) fix(rpc): clear the close grace timer when dispose throws synchronously; give router registry fakes a closeGraceMs (#5929)
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11328](https://github.com/crewAIInc/crewAI/pull/11328) fix(evaluation): include the final message in reasoning loop detection
+- [crewAIInc/crewAI#11327](https://github.com/crewAIInc/crewAI/pull/11327) fix(skills): reject traversing org/name in the skill cache
+- [crewAIInc/crewAI#11326](https://github.com/crewAIInc/crewAI/pull/11326) fix(task): keep a guardrail list result instead of dropping it
+- [crewAIInc/crewAI#11325](https://github.com/crewAIInc/crewAI/pull/11325) fix(files): treat AsyncFileStream as a first-class file source
+- [crewAIInc/crewAI#11316](https://github.com/crewAIInc/crewAI/pull/11316) fix(memory): drain background saves before forget
+- [crewAIInc/crewAI#11315](https://github.com/crewAIInc/crewAI/pull/11315) fix(rag): never exceed chunk_size when merging splits
+- [crewAIInc/crewAI#11314](https://github.com/crewAIInc/crewAI/pull/11314) fix(memory): keep private/source on consolidation update
+- [crewAIInc/crewAI#11313](https://github.com/crewAIInc/crewAI/pull/11313) fix(core): do not write project_id into a multiline string
+- [crewAIInc/crewAI#11308](https://github.com/crewAIInc/crewAI/pull/11308) fix(prompts): treat persona placeholders inside values as literal text
+- [crewAIInc/crewAI#11307](https://github.com/crewAIInc/crewAI/pull/11307) fix(planning): include every knowledge source in the tasks summary
+- [crewAIInc/crewAI#11306](https://github.com/crewAIInc/crewAI/pull/11306) fix(utilities): keep the sign when parsing training floats
+- [crewAIInc/crewAI#11305](https://github.com/crewAIInc/crewAI/pull/11305) fix(tasks): keep a caller-provided TaskOutput summary
+- [crewAIInc/crewAI#11298](https://github.com/crewAIInc/crewAI/pull/11298) fix(files): count spreadsheet distinct values exactly, not by display text
+- [crewAIInc/crewAI#11296](https://github.com/crewAIInc/crewAI/pull/11296) fix(files): keep spreadsheet columns whose generated header name collides with a literal one
+- [crewAIInc/crewAI#11294](https://github.com/crewAIInc/crewAI/pull/11294) fix(memory): include the requested scope in deep recall candidates
+- [crewAIInc/crewAI#11293](https://github.com/crewAIInc/crewAI/pull/11293) fix(rag): auto-detect data_type per item in RagTool.add()
+- [crewAIInc/crewAI#11274](https://github.com/crewAIInc/crewAI/pull/11274) fix(project): keep distinct agents that share a role in @crew
+- [crewAIInc/crewAI#11273](https://github.com/crewAIInc/crewAI/pull/11273) fix(streaming): do not join the sync worker thread on early close
+- [crewAIInc/crewAI#11270](https://github.com/crewAIInc/crewAI/pull/11270) fix(tools): keep ToolCollection name cache in sync with the list
+- [crewAIInc/crewAI#11268](https://github.com/crewAIInc/crewAI/pull/11268) fix(project): @CrewBase subclass inherits agents, tasks and hooks from its base
+- [crewAIInc/crewAI#11266](https://github.com/crewAIInc/crewAI/pull/11266) fix(a2a): cancel wrapped execution when the cancellable wrapper is cancelled
+- [crewAIInc/crewAI#11264](https://github.com/crewAIInc/crewAI/pull/11264) fix(flow): deep-copy dict initial_state so nested values are not shared
 - [crewAIInc/crewAI#11261](https://github.com/crewAIInc/crewAI/pull/11261) fix(rag): disambiguate lossy Chroma collection names with a hash suffix
 - [crewAIInc/crewAI#11259](https://github.com/crewAIInc/crewAI/pull/11259) fix(a2a): do not duplicate result text from history and artifact
 - [crewAIInc/crewAI#11257](https://github.com/crewAIInc/crewAI/pull/11257) fix(crew): set up agents in replay() like kickoff() does
@@ -509,7 +529,6 @@ Merged upstream pull requests: **135** across **26** repositories.
 - [openbot-hub/openbot#4382](https://github.com/openbot-hub/openbot/pull/4382) fix(dev): run the pre-commit checks when OpenBot is in a subdirectory
 - [openbot-hub/openbot#4381](https://github.com/openbot-hub/openbot/pull/4381) fix(dev): bind the dev stack to loopback unless --lan is passed
 - [openbot-hub/openbot#3786](https://github.com/openbot-hub/openbot/pull/3786) fix(backend): re-read a spent usage reading before its reset
-- [openbot-hub/openbot#3686](https://github.com/openbot-hub/openbot/pull/3686) Fail the Gemini turn when Google answers with an account verification prompt
 - [openclaw/openclaw#177754](https://github.com/openclaw/openclaw/pull/177754) fix(memory): report unexpected loss of remote file watching
 - [openclaw/openclaw#176558](https://github.com/openclaw/openclaw/pull/176558) fix(irc): SecretRef IRC passwords fail validation and service-only NickServ overrides skip the inherited ref
 - [RoggeOhta/awesome-codex-cli#487](https://github.com/RoggeOhta/awesome-codex-cli/pull/487) Add openflow to Cross-Agent Tools
