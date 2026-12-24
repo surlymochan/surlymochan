@@ -80,10 +80,11 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **135** across **26** repositories.
+Merged upstream pull requests: **136** across **26** repositories.
 
 **code-yeongyu/senpi**
 
+- [senpi#6283](https://github.com/code-yeongyu/senpi/pull/6283) fix(ask-user): gate a partial answer to a multi-question required call
 - [senpi#8462](https://github.com/code-yeongyu/senpi/pull/8462) fix(ai): omit empty tools for OpenAI-compatible endpoints that refuse them (#16137)
 - [senpi#6320](https://github.com/code-yeongyu/senpi/pull/6320) fix(coding-agent): log rotation follow-ups from #2977
 - [senpi#6155](https://github.com/code-yeongyu/senpi/pull/6155) fix(ai): renew Cursor logins through the IDE refresh grant (#2919)
@@ -275,7 +276,7 @@ Merged upstream pull requests: **135** across **26** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (273)</summary>
+<summary>In review (294)</summary>
 
 - [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
@@ -337,17 +338,39 @@ Merged upstream pull requests: **135** across **26** repositories.
 - [code-yeongyu/oh-my-openagent#12041](https://github.com/code-yeongyu/oh-my-openagent/pull/12041) fix(lsp): honor lsp bindings from oh-my-opencode.jsonc fallback configs
 - [code-yeongyu/oh-my-openagent#11745](https://github.com/code-yeongyu/oh-my-openagent/pull/11745) fix(omo-opencode): session_list date filter uses metadata time.updated instead of reading every session (#10796)
 - [code-yeongyu/oh-my-openagent#11088](https://github.com/code-yeongyu/oh-my-openagent/pull/11088) feat(mcp): add Volcano Engine as a websearch provider
-- [code-yeongyu/oh-my-openagent#11087](https://github.com/code-yeongyu/oh-my-openagent/pull/11087) fix(omo-senpi): cover gateway-rules-extension in build-extension --check (#8263)
 - [code-yeongyu/oh-my-openagent#11075](https://github.com/code-yeongyu/oh-my-openagent/pull/11075) fix(installer-mirror): retry transient GitHub 5xx asset downloads with backoff
 - [code-yeongyu/oh-my-openagent#10955](https://github.com/code-yeongyu/oh-my-openagent/pull/10955) fix(config-migration): report legacy keys that config migrate does not import
 - [code-yeongyu/senpi#8547](https://github.com/code-yeongyu/senpi/pull/8547) fix(coding-agent): title the process with APP_COMMAND so OSC 7577 resume reports match
 - [code-yeongyu/senpi#8518](https://github.com/code-yeongyu/senpi/pull/8518) fix(coding-agent): keep AuthStorage memory matching disk when a write fails
 - [code-yeongyu/senpi#7412](https://github.com/code-yeongyu/senpi/pull/7412) fix(coding-agent): allow "/" in host session model ids
 - [code-yeongyu/senpi#6503](https://github.com/code-yeongyu/senpi/pull/6503) fix(ai): decode JSON-encoded tool arguments for Records, typeless unions and protocol-validated schemas
-- [code-yeongyu/senpi#6283](https://github.com/code-yeongyu/senpi/pull/6283) fix(ask-user): gate a partial answer to a multi-question required call
 - [code-yeongyu/senpi#6205](https://github.com/code-yeongyu/senpi/pull/6205) fix(rpc): clear the close grace timer when dispose throws synchronously; give router registry fakes a closeGraceMs (#5929)
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11414](https://github.com/crewAIInc/crewAI/pull/11414) fix(task): distinguish task/agent keys when a field contains '/'
+- [crewAIInc/crewAI#11413](https://github.com/crewAIInc/crewAI/pull/11413) fix(knowledge): keep collection_name and embedder on Knowledge
+- [crewAIInc/crewAI#11411](https://github.com/crewAIInc/crewAI/pull/11411) fix(azure): recognize o-series deployments as OpenAI models
+- [crewAIInc/crewAI#11410](https://github.com/crewAIInc/crewAI/pull/11410) fix(tools): keep element boundaries in ScrapeElementFromWebsiteTool text
+- [crewAIInc/crewAI#11406](https://github.com/crewAIInc/crewAI/pull/11406) fix(mcp): keep explicitly empty tool arguments
+- [crewAIInc/crewAI#11404](https://github.com/crewAIInc/crewAI/pull/11404) fix(hooks): unregister filtered hooks by the original function
+- [crewAIInc/crewAI#11403](https://github.com/crewAIInc/crewAI/pull/11403) fix(memory): normalize timezone-aware timestamps to naive UTC
+- [crewAIInc/crewAI#11402](https://github.com/crewAIInc/crewAI/pull/11402) fix(bedrock): keep assistant text alongside tool_calls in Converse history
+- [crewAIInc/crewAI#11394](https://github.com/crewAIInc/crewAI/pull/11394) fix(evaluation): match evaluated task beyond shared description
+- [crewAIInc/crewAI#11392](https://github.com/crewAIInc/crewAI/pull/11392) fix(streaming): replay cached frames on re-subscribe
+- [crewAIInc/crewAI#11390](https://github.com/crewAIInc/crewAI/pull/11390) fix(converter): accept dict LLM responses
+- [crewAIInc/crewAI#11388](https://github.com/crewAIInc/crewAI/pull/11388) fix(openai): try later tool calls when the first is unknown
+- [crewAIInc/crewAI#11384](https://github.com/crewAIInc/crewAI/pull/11384) fix(flow): collapse multimodal user content to text
+- [crewAIInc/crewAI#11383](https://github.com/crewAIInc/crewAI/pull/11383) fix(utilities): wait only the rest of the RPM window
+- [crewAIInc/crewAI#11382](https://github.com/crewAIInc/crewAI/pull/11382) fix(utilities): keep tool calls and text parts in summary rendering
+- [crewAIInc/crewAI#11381](https://github.com/crewAIInc/crewAI/pull/11381) fix(anthropic): keep assistant text on tool-use turns
+- [crewAIInc/crewAI#11368](https://github.com/crewAIInc/crewAI/pull/11368) fix(crew): do not double-count manager token usage in calculate_usage_metrics
+- [crewAIInc/crewAI#11365](https://github.com/crewAIInc/crewAI/pull/11365) fix(openai): convert chat-style content blocks for the Responses API
+- [crewAIInc/crewAI#11363](https://github.com/crewAIInc/crewAI/pull/11363) fix(utilities): keep $ref sibling keys when inlining refs in resolve_refs
+- [crewAIInc/crewAI#11361](https://github.com/crewAIInc/crewAI/pull/11361) fix(snowflake): keep assistant text and tool arguments in Claude tool-turn summary
+- [crewAIInc/crewAI#11336](https://github.com/crewAIInc/crewAI/pull/11336) fix(a2a): include DataPart results in extract_task_result_parts
+- [crewAIInc/crewAI#11335](https://github.com/crewAIInc/crewAI/pull/11335) fix(mcp): match AMP specific tool exactly instead of by name suffix
+- [crewAIInc/crewAI#11334](https://github.com/crewAIInc/crewAI/pull/11334) fix(knowledge): chunk CSV/JSON file content instead of str(dict) repr
+- [crewAIInc/crewAI#11333](https://github.com/crewAIInc/crewAI/pull/11333) fix(memory): keep non-ASCII scope names distinct instead of collapsing to unknown
 - [crewAIInc/crewAI#11328](https://github.com/crewAIInc/crewAI/pull/11328) fix(evaluation): include the final message in reasoning loop detection
 - [crewAIInc/crewAI#11327](https://github.com/crewAIInc/crewAI/pull/11327) fix(skills): reject traversing org/name in the skill cache
 - [crewAIInc/crewAI#11326](https://github.com/crewAIInc/crewAI/pull/11326) fix(task): keep a guardrail list result instead of dropping it
@@ -531,7 +554,6 @@ Merged upstream pull requests: **135** across **26** repositories.
 - [openbot-hub/openbot#3786](https://github.com/openbot-hub/openbot/pull/3786) fix(backend): re-read a spent usage reading before its reset
 - [openclaw/openclaw#177754](https://github.com/openclaw/openclaw/pull/177754) fix(memory): report unexpected loss of remote file watching
 - [openclaw/openclaw#176558](https://github.com/openclaw/openclaw/pull/176558) fix(irc): SecretRef IRC passwords fail validation and service-only NickServ overrides skip the inherited ref
-- [RoggeOhta/awesome-codex-cli#487](https://github.com/RoggeOhta/awesome-codex-cli/pull/487) Add openflow to Cross-Agent Tools
 - [run-llama/llama_index#24807](https://github.com/run-llama/llama_index/pull/24807) fix(core): keep modern Nodes in MultiModalRetrieverEvaluator
 - [run-llama/llama_index#24513](https://github.com/run-llama/llama_index/pull/24513) fix(postgres): make metadata EQ filters type-strict and handle NaN
 - [run-llama/llama_index#24512](https://github.com/run-llama/llama_index/pull/24512) fix(postgres): compare 64-bit integer filters exactly instead of via float64
