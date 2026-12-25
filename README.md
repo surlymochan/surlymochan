@@ -276,7 +276,7 @@ Merged upstream pull requests: **136** across **26** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (294)</summary>
+<summary>In review (314)</summary>
 
 - [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
@@ -347,6 +347,26 @@ Merged upstream pull requests: **136** across **26** repositories.
 - [code-yeongyu/senpi#6205](https://github.com/code-yeongyu/senpi/pull/6205) fix(rpc): clear the close grace timer when dispose throws synchronously; give router registry fakes a closeGraceMs (#5929)
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11477](https://github.com/crewAIInc/crewAI/pull/11477) fix(knowledge): keep collection_name/embedder and source fields through dump/restore
+- [crewAIInc/crewAI#11476](https://github.com/crewAIInc/crewAI/pull/11476) fix(tools): detect RAG data type for uppercase file extensions
+- [crewAIInc/crewAI#11475](https://github.com/crewAIInc/crewAI/pull/11475) fix(crew): clear stale output when a conditional task is skipped
+- [crewAIInc/crewAI#11471](https://github.com/crewAIInc/crewAI/pull/11471) fix(events): duplicate Depends() no longer raises a false CircularDependencyError
+- [crewAIInc/crewAI#11467](https://github.com/crewAIInc/crewAI/pull/11467) fix(cli): write initial-commit excludes to the real git dir, not a fake .git in the cwd
+- [crewAIInc/crewAI#11464](https://github.com/crewAIInc/crewAI/pull/11464) fix(mcp): fail HTTP exchanges that never answer the request
+- [crewAIInc/crewAI#11462](https://github.com/crewAIInc/crewAI/pull/11462) fix(memory): apply the scope argument in MemorySlice.recall
+- [crewAIInc/crewAI#11459](https://github.com/crewAIInc/crewAI/pull/11459) fix(tools): index GithubSearchTool repo given without content_types
+- [crewAIInc/crewAI#11453](https://github.com/crewAIInc/crewAI/pull/11453) fix(files): do not mask RuntimeError from file-store sync wrappers in a running loop
+- [crewAIInc/crewAI#11452](https://github.com/crewAIInc/crewAI/pull/11452) fix(files): enforce TextConstraints in validate_text
+- [crewAIInc/crewAI#11451](https://github.com/crewAIInc/crewAI/pull/11451) fix(tools): fetch later Databricks result chunks instead of dropping their rows
+- [crewAIInc/crewAI#11448](https://github.com/crewAIInc/crewAI/pull/11448) fix(cli): read ahead/behind from the tracking annotation, not branch names
+- [crewAIInc/crewAI#11444](https://github.com/crewAIInc/crewAI/pull/11444) fix(files): run UploadCache sync wrappers off the running event loop
+- [crewAIInc/crewAI#11443](https://github.com/crewAIInc/crewAI/pull/11443) fix(tools): key Snowflake cache by effective database and schema
+- [crewAIInc/crewAI#11442](https://github.com/crewAIInc/crewAI/pull/11442) fix(usage): read nested *_details cached/reasoning tokens in UsageMetrics.from_provider_dict
+- [crewAIInc/crewAI#11440](https://github.com/crewAIInc/crewAI/pull/11440) fix(cli): keep non-ASCII and quoted filenames in the deploy ZIP
+- [crewAIInc/crewAI#11434](https://github.com/crewAIInc/crewAI/pull/11434) fix(llm): execute streamed tool calls on the async LiteLLM path
+- [crewAIInc/crewAI#11433](https://github.com/crewAIInc/crewAI/pull/11433) fix(utilities): keep scrubbing credentials next to a properties mapping
+- [crewAIInc/crewAI#11431](https://github.com/crewAIInc/crewAI/pull/11431) fix(tools): keep null entries for expired Brave local POI ids
+- [crewAIInc/crewAI#11429](https://github.com/crewAIInc/crewAI/pull/11429) fix(cli): convert Poetry constraints to PEP 508 in crewai update
 - [crewAIInc/crewAI#11414](https://github.com/crewAIInc/crewAI/pull/11414) fix(task): distinguish task/agent keys when a field contains '/'
 - [crewAIInc/crewAI#11413](https://github.com/crewAIInc/crewAI/pull/11413) fix(knowledge): keep collection_name and embedder on Knowledge
 - [crewAIInc/crewAI#11411](https://github.com/crewAIInc/crewAI/pull/11411) fix(azure): recognize o-series deployments as OpenAI models
