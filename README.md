@@ -80,10 +80,13 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **136** across **26** repositories.
+Merged upstream pull requests: **141** across **26** repositories.
 
 **code-yeongyu/senpi**
 
+- [senpi#8518](https://github.com/code-yeongyu/senpi/pull/8518) fix(coding-agent): keep AuthStorage memory matching disk when a write fails
+- [senpi#7412](https://github.com/code-yeongyu/senpi/pull/7412) fix(coding-agent): allow "/" in host session model ids
+- [senpi#6205](https://github.com/code-yeongyu/senpi/pull/6205) fix(rpc): clear the close grace timer when dispose throws synchronously; give router registry fakes a closeGraceMs (#5929)
 - [senpi#6283](https://github.com/code-yeongyu/senpi/pull/6283) fix(ask-user): gate a partial answer to a multi-question required call
 - [senpi#8462](https://github.com/code-yeongyu/senpi/pull/8462) fix(ai): omit empty tools for OpenAI-compatible endpoints that refuse them (#16137)
 - [senpi#6320](https://github.com/code-yeongyu/senpi/pull/6320) fix(coding-agent): log rotation follow-ups from #2977
@@ -128,6 +131,8 @@ Merged upstream pull requests: **136** across **26** repositories.
 
 **alvinunreal/oh-my-opencode-slim**
 
+- [oh-my-opencode-slim#2087](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2087) fix(smartfetch): resolve relative links in fallback markdown
+- [oh-my-opencode-slim#2085](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2085) fix(smartfetch): only real meta declarations declare the charset
 - [oh-my-opencode-slim#2030](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2030) fix(compat): keep empty arguments on the cmd.exe shim command line
 - [oh-my-opencode-slim#2026](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2026) fix(config): don't resolve Object.prototype members as agent aliases
 - [oh-my-opencode-slim#2025](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2025) fix(cli): don't claim file plugin entries that only contain the package name
@@ -276,7 +281,7 @@ Merged upstream pull requests: **136** across **26** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (314)</summary>
+<summary>In review (328)</summary>
 
 - [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
@@ -301,6 +306,7 @@ Merged upstream pull requests: **136** across **26** repositories.
 - [ag-ui-protocol/ag-ui#3258](https://github.com/ag-ui-protocol/ag-ui/pull/3258) fix(adk-middleware): filter rewound events in adk_events_to_messages
 - [ag-ui-protocol/ag-ui#3241](https://github.com/ag-ui-protocol/ag-ui/pull/3241) fix(client): give interrupts without expiresAt a bounded default expiry
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
+- [alvinunreal/oh-my-opencode-slim#2090](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2090) fix(tool-loop-guard): don't treat a tool named "constructor" as exempt
 - [ARUNAGIRINATHAN-K/ai-agent-registry#494](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry/pull/494) Add OpenFlow to Coding Agents
 - [benchflow-ai/awesome-evals#134](https://github.com/benchflow-ai/awesome-evals/pull/134) Add openflow to eval frameworks and harnesses
 - [BerriAI/litellm#58422](https://github.com/BerriAI/litellm/pull/58422) fix(core): treat non-finite float env values as unset
@@ -341,12 +347,25 @@ Merged upstream pull requests: **136** across **26** repositories.
 - [code-yeongyu/oh-my-openagent#11075](https://github.com/code-yeongyu/oh-my-openagent/pull/11075) fix(installer-mirror): retry transient GitHub 5xx asset downloads with backoff
 - [code-yeongyu/oh-my-openagent#10955](https://github.com/code-yeongyu/oh-my-openagent/pull/10955) fix(config-migration): report legacy keys that config migrate does not import
 - [code-yeongyu/senpi#8547](https://github.com/code-yeongyu/senpi/pull/8547) fix(coding-agent): title the process with APP_COMMAND so OSC 7577 resume reports match
-- [code-yeongyu/senpi#8518](https://github.com/code-yeongyu/senpi/pull/8518) fix(coding-agent): keep AuthStorage memory matching disk when a write fails
-- [code-yeongyu/senpi#7412](https://github.com/code-yeongyu/senpi/pull/7412) fix(coding-agent): allow "/" in host session model ids
 - [code-yeongyu/senpi#6503](https://github.com/code-yeongyu/senpi/pull/6503) fix(ai): decode JSON-encoded tool arguments for Records, typeless unions and protocol-validated schemas
-- [code-yeongyu/senpi#6205](https://github.com/code-yeongyu/senpi/pull/6205) fix(rpc): clear the close grace timer when dispose throws synchronously; give router registry fakes a closeGraceMs (#5929)
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
+- [comet-ml/opik#10798](https://github.com/comet-ml/opik/pull/10798) issue-10797 SDK fix: keep attachment entity paths inside the attachments tree
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11532](https://github.com/crewAIInc/crewAI/pull/11532) fix(converter): extract first JSON object instead of greedy brace match
+- [crewAIInc/crewAI#11531](https://github.com/crewAIInc/crewAI/pull/11531) fix(tools): label local images with their real media type in Vision/OCR tools
+- [crewAIInc/crewAI#11528](https://github.com/crewAIInc/crewAI/pull/11528) fix(memory): parse fenced-JSON and JSON-string LLM responses in analyze helpers
+- [crewAIInc/crewAI#11526](https://github.com/crewAIInc/crewAI/pull/11526) fix(utilities): keep const/default/enum literals out of schema sanitizers
+- [crewAIInc/crewAI#11523](https://github.com/crewAIInc/crewAI/pull/11523) fix(tools): keep ScrapegraphScrapeTool client open across runs
+- [crewAIInc/crewAI#11510](https://github.com/crewAIInc/crewAI/pull/11510) fix(agents): don't silently accept Action + Final Answer in one ReAct response
+- [crewAIInc/crewAI#11509](https://github.com/crewAIInc/crewAI/pull/11509) fix(tools): return all generated images from DallETool when n > 1
+- [crewAIInc/crewAI#11508](https://github.com/crewAIInc/crewAI/pull/11508) fix(llms): honor Retry-After on httpx/response-shaped provider errors
+- [crewAIInc/crewAI#11501](https://github.com/crewAIInc/crewAI/pull/11501) fix(llms): subdivide summarization parts that exceed the context window
+- [crewAIInc/crewAI#11499](https://github.com/crewAIInc/crewAI/pull/11499) fix(utilities): don't hold the RPM lock while waiting for the window to roll over
+- [crewAIInc/crewAI#11498](https://github.com/crewAIInc/crewAI/pull/11498) fix(tools): keep all MCP text blocks and surface isError in MergeAgentHandlerTool
+- [crewAIInc/crewAI#11495](https://github.com/crewAIInc/crewAI/pull/11495) fix(flow): register underscore-named flow methods
+- [crewAIInc/crewAI#11494](https://github.com/crewAIInc/crewAI/pull/11494) fix(tools): decode Bedrock agent completion stream incrementally
+- [crewAIInc/crewAI#11493](https://github.com/crewAIInc/crewAI/pull/11493) fix(utilities): redact credential parameters in URL fragments
+- [crewAIInc/crewAI#11491](https://github.com/crewAIInc/crewAI/pull/11491) fix(memory): search requested scope in deep recall and confine LLM-suggested scopes
 - [crewAIInc/crewAI#11477](https://github.com/crewAIInc/crewAI/pull/11477) fix(knowledge): keep collection_name/embedder and source fields through dump/restore
 - [crewAIInc/crewAI#11476](https://github.com/crewAIInc/crewAI/pull/11476) fix(tools): detect RAG data type for uppercase file extensions
 - [crewAIInc/crewAI#11475](https://github.com/crewAIInc/crewAI/pull/11475) fix(crew): clear stale output when a conditional task is skipped
