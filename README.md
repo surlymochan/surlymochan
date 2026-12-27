@@ -80,7 +80,7 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **141** across **26** repositories.
+Merged upstream pull requests: **146** across **26** repositories.
 
 **code-yeongyu/senpi**
 
@@ -131,6 +131,10 @@ Merged upstream pull requests: **141** across **26** repositories.
 
 **alvinunreal/oh-my-opencode-slim**
 
+- [oh-my-opencode-slim#2103](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2103) fix(config): own-property preset resolution for prototype-named presets
+- [oh-my-opencode-slim#2097](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2097) fix(cli): recognise local checkouts whose package.json starts with a UTF-8 BOM
+- [oh-my-opencode-slim#2090](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2090) fix(tool-loop-guard): don't treat a tool named "constructor" as exempt
+- [oh-my-opencode-slim#2093](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2093) fix(frontmatter): only a whole --- line closes the block
 - [oh-my-opencode-slim#2087](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2087) fix(smartfetch): resolve relative links in fallback markdown
 - [oh-my-opencode-slim#2085](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2085) fix(smartfetch): only real meta declarations declare the charset
 - [oh-my-opencode-slim#2030](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2030) fix(compat): keep empty arguments on the cmd.exe shim command line
@@ -163,6 +167,7 @@ Merged upstream pull requests: **141** across **26** repositories.
 
 **code-yeongyu/oh-my-openagent**
 
+- [oh-my-openagent#11745](https://github.com/code-yeongyu/oh-my-openagent/pull/11745) fix(omo-opencode): session_list date filter uses metadata time.updated instead of reading every session (#10796)
 - [oh-my-openagent#13311](https://github.com/code-yeongyu/oh-my-openagent/pull/13311) test(senpi-task): fail the tripwire marker test fast naming the hung stage
 - [oh-my-openagent#12623](https://github.com/code-yeongyu/oh-my-openagent/pull/12623) fix(no-raw-tls): list the omo-native omowright runtime in KNOWN_BUILT_RUNTIMES (#12242)
 - [oh-my-openagent#11077](https://github.com/code-yeongyu/oh-my-openagent/pull/11077) fix(omo-native): warn on broken catalog cache for proxy blocks and name keyed ids missing from the catalog
@@ -281,8 +286,13 @@ Merged upstream pull requests: **141** across **26** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (328)</summary>
+<summary>In review (344)</summary>
 
+- [ag-ui-protocol/ag-ui#3770](https://github.com/ag-ui-protocol/ag-ui/pull/3770) fix(client): strip filtered tool calls from MESSAGES_SNAPSHOT (#3769)
+- [ag-ui-protocol/ag-ui#3767](https://github.com/ag-ui-protocol/ag-ui/pull/3767) fix(client): keep own __proto__ chunk remainder through expansion
+- [ag-ui-protocol/ag-ui#3764](https://github.com/ag-ui-protocol/ag-ui/pull/3764) fix(client): copy state on intake in the legacy bridge
+- [ag-ui-protocol/ag-ui#3762](https://github.com/ag-ui-protocol/ag-ui/pull/3762) fix(core): keep distinct provider/model pairs separate in aggregateTokenUsage
+- [ag-ui-protocol/ag-ui#3760](https://github.com/ag-ui-protocol/ag-ui/pull/3760) fix(langgraph): stream content carried on the finish_reason chunk (#3428)
 - [ag-ui-protocol/ag-ui#3632](https://github.com/ag-ui-protocol/ag-ui/pull/3632) fix(a2ui-toolkit): collect binding paths iteratively in Python validator
 - [ag-ui-protocol/ag-ui#3608](https://github.com/ag-ui-protocol/ag-ui/pull/3608) fix(crew-ai): emit backend tool call on tool_usage_started, close on finished
 - [ag-ui-protocol/ag-ui#3606](https://github.com/ag-ui-protocol/ag-ui/pull/3606) fix(dart): accept multipart tool results in ToolCallResultEvent and ToolMessage
@@ -306,7 +316,9 @@ Merged upstream pull requests: **141** across **26** repositories.
 - [ag-ui-protocol/ag-ui#3258](https://github.com/ag-ui-protocol/ag-ui/pull/3258) fix(adk-middleware): filter rewound events in adk_events_to_messages
 - [ag-ui-protocol/ag-ui#3241](https://github.com/ag-ui-protocol/ag-ui/pull/3241) fix(client): give interrupts without expiresAt a bounded default expiry
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
-- [alvinunreal/oh-my-opencode-slim#2090](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2090) fix(tool-loop-guard): don't treat a tool named "constructor" as exempt
+- [agno-agi/agno#12675](https://github.com/agno-agi/agno/pull/12675) fix: strip UTF-8 BOM in text-based knowledge readers
+- [alvinunreal/oh-my-opencode-slim#2101](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2101) fix(redact): mask URL passwords with empty user or raw @ in password
+- [alvinunreal/oh-my-opencode-slim#2099](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2099) fix(cli): only a whole --- line closes bundled-skill frontmatter
 - [ARUNAGIRINATHAN-K/ai-agent-registry#494](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry/pull/494) Add OpenFlow to Coding Agents
 - [benchflow-ai/awesome-evals#134](https://github.com/benchflow-ai/awesome-evals/pull/134) Add openflow to eval frameworks and harnesses
 - [BerriAI/litellm#58422](https://github.com/BerriAI/litellm/pull/58422) fix(core): treat non-finite float env values as unset
@@ -342,7 +354,6 @@ Merged upstream pull requests: **141** across **26** repositories.
 - [code-yeongyu/oh-my-openagent#12616](https://github.com/code-yeongyu/oh-my-openagent/pull/12616) fix(utils): logger no longer captures globalThis timers at module load; close #12218 follow-ups
 - [code-yeongyu/oh-my-openagent#12069](https://github.com/code-yeongyu/oh-my-openagent/pull/12069) fix(senpi-task): guard timer unref in host heartbeat teardown (#11714)
 - [code-yeongyu/oh-my-openagent#12041](https://github.com/code-yeongyu/oh-my-openagent/pull/12041) fix(lsp): honor lsp bindings from oh-my-opencode.jsonc fallback configs
-- [code-yeongyu/oh-my-openagent#11745](https://github.com/code-yeongyu/oh-my-openagent/pull/11745) fix(omo-opencode): session_list date filter uses metadata time.updated instead of reading every session (#10796)
 - [code-yeongyu/oh-my-openagent#11088](https://github.com/code-yeongyu/oh-my-openagent/pull/11088) feat(mcp): add Volcano Engine as a websearch provider
 - [code-yeongyu/oh-my-openagent#11075](https://github.com/code-yeongyu/oh-my-openagent/pull/11075) fix(installer-mirror): retry transient GitHub 5xx asset downloads with backoff
 - [code-yeongyu/oh-my-openagent#10955](https://github.com/code-yeongyu/oh-my-openagent/pull/10955) fix(config-migration): report legacy keys that config migrate does not import
@@ -351,6 +362,16 @@ Merged upstream pull requests: **141** across **26** repositories.
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#10798](https://github.com/comet-ml/opik/pull/10798) issue-10797 SDK fix: keep attachment entity paths inside the attachments tree
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11584](https://github.com/crewAIInc/crewAI/pull/11584) fix(cli): parse .env with dotenv syntax so rewrites do not corrupt it
+- [crewAIInc/crewAI#11574](https://github.com/crewAIInc/crewAI/pull/11574) fix(memory): fail loudly when embedder returns wrong number of embeddings
+- [crewAIInc/crewAI#11572](https://github.com/crewAIInc/crewAI/pull/11572) fix(utilities): don't overwrite a JSON log that can't be read back
+- [crewAIInc/crewAI#11567](https://github.com/crewAIInc/crewAI/pull/11567) fix(schema): preserve $ref sibling keys in resolve_refs
+- [crewAIInc/crewAI#11565](https://github.com/crewAIInc/crewAI/pull/11565) fix(events): duplicate Depends entry is not a circular dependency
+- [crewAIInc/crewAI#11563](https://github.com/crewAIInc/crewAI/pull/11563) fix(skills): reject duplicate keys in SKILL.md frontmatter
+- [crewAIInc/crewAI#11562](https://github.com/crewAIInc/crewAI/pull/11562) fix(skills): discover a skill at the search path itself
+- [crewAIInc/crewAI#11559](https://github.com/crewAIInc/crewAI/pull/11559) fix(a2a): key extension conversation state by instance, not class
+- [crewAIInc/crewAI#11557](https://github.com/crewAIInc/crewAI/pull/11557) fix(a2a): honor alternative security requirements in auth validation
+- [crewAIInc/crewAI#11537](https://github.com/crewAIInc/crewAI/pull/11537) fix(a2a): expand wildcard content types and ignore MIME parameters in negotiation
 - [crewAIInc/crewAI#11532](https://github.com/crewAIInc/crewAI/pull/11532) fix(converter): extract first JSON object instead of greedy brace match
 - [crewAIInc/crewAI#11531](https://github.com/crewAIInc/crewAI/pull/11531) fix(tools): label local images with their real media type in Vision/OCR tools
 - [crewAIInc/crewAI#11528](https://github.com/crewAIInc/crewAI/pull/11528) fix(memory): parse fenced-JSON and JSON-string LLM responses in analyze helpers
