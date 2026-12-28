@@ -80,7 +80,7 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **146** across **26** repositories.
+Merged upstream pull requests: **149** across **26** repositories.
 
 **code-yeongyu/senpi**
 
@@ -131,6 +131,9 @@ Merged upstream pull requests: **146** across **26** repositories.
 
 **alvinunreal/oh-my-opencode-slim**
 
+- [oh-my-opencode-slim#2109](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2109) fix(acp): keep unknown progress statuses on the fallback glyph
+- [oh-my-opencode-slim#2107](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2107) fix(interview): reject truncated hunk followed only by empty lines
+- [oh-my-opencode-slim#2105](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2105) fix(interview): keep trailing blank context in spec patches when header counts require it
 - [oh-my-opencode-slim#2103](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2103) fix(config): own-property preset resolution for prototype-named presets
 - [oh-my-opencode-slim#2097](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2097) fix(cli): recognise local checkouts whose package.json starts with a UTF-8 BOM
 - [oh-my-opencode-slim#2090](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2090) fix(tool-loop-guard): don't treat a tool named "constructor" as exempt
@@ -286,7 +289,7 @@ Merged upstream pull requests: **146** across **26** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (344)</summary>
+<summary>In review (347)</summary>
 
 - [ag-ui-protocol/ag-ui#3770](https://github.com/ag-ui-protocol/ag-ui/pull/3770) fix(client): strip filtered tool calls from MESSAGES_SNAPSHOT (#3769)
 - [ag-ui-protocol/ag-ui#3767](https://github.com/ag-ui-protocol/ag-ui/pull/3767) fix(client): keep own __proto__ chunk remainder through expansion
@@ -317,6 +320,8 @@ Merged upstream pull requests: **146** across **26** repositories.
 - [ag-ui-protocol/ag-ui#3241](https://github.com/ag-ui-protocol/ag-ui/pull/3241) fix(client): give interrupts without expiresAt a bounded default expiry
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
 - [agno-agi/agno#12675](https://github.com/agno-agi/agno/pull/12675) fix: strip UTF-8 BOM in text-based knowledge readers
+- [alvinunreal/oh-my-opencode-slim#2113](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2113) fix(interview): collapse case-variant state tags in history
+- [alvinunreal/oh-my-opencode-slim#2111](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2111) fix(image): recognize mime casing and data-URL parameters
 - [alvinunreal/oh-my-opencode-slim#2101](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2101) fix(redact): mask URL passwords with empty user or raw @ in password
 - [alvinunreal/oh-my-opencode-slim#2099](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2099) fix(cli): only a whole --- line closes bundled-skill frontmatter
 - [ARUNAGIRINATHAN-K/ai-agent-registry#494](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry/pull/494) Add OpenFlow to Coding Agents
@@ -362,6 +367,7 @@ Merged upstream pull requests: **146** across **26** repositories.
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#10798](https://github.com/comet-ml/opik/pull/10798) issue-10797 SDK fix: keep attachment entity paths inside the attachments tree
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11591](https://github.com/crewAIInc/crewAI/pull/11591) fix(serialization): apply to_serializable exclude inside nested models
 - [crewAIInc/crewAI#11584](https://github.com/crewAIInc/crewAI/pull/11584) fix(cli): parse .env with dotenv syntax so rewrites do not corrupt it
 - [crewAIInc/crewAI#11574](https://github.com/crewAIInc/crewAI/pull/11574) fix(memory): fail loudly when embedder returns wrong number of embeddings
 - [crewAIInc/crewAI#11572](https://github.com/crewAIInc/crewAI/pull/11572) fix(utilities): don't overwrite a JSON log that can't be read back
