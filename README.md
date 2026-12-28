@@ -9,7 +9,7 @@
 
 **AI agents · Harness engineering · Reliable loops & graphs**
 
-<p><img src="https://komarev.com/ghpvc/?username=surlymochan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views counter"> <img src="https://img.shields.io/badge/Pull_Requests-5%2C021-blue?logo=github" alt="Pull Requests: 5,021"> <img src="https://img.shields.io/badge/Commits-13%2C750-green?logo=github" alt="Commits: 13,750"></p>
+<p><img src="https://komarev.com/ghpvc/?username=surlymochan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views counter"> <img src="https://img.shields.io/badge/Pull_Requests-5%2C507-blue?logo=github" alt="Pull Requests: 5,507"> <img src="https://img.shields.io/badge/Commits-14%2C955-green?logo=github" alt="Commits: 14,955"></p>
 
 ## Start Here
 
@@ -69,10 +69,10 @@ Opened and merged PRs across my projects, nibiru-labs and upstream repositories,
 
 Recent merged contributions:
 
-- **[awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit/pull/874)** — Add openflow to the Ecosystem table.
-- **[senpi](https://github.com/code-yeongyu/senpi/pull/8462)** — fix(ai): omit empty tools for OpenAI-compatible endpoints that refuse them (#16137).
-- **[crewAI](https://github.com/crewAIInc/crewAI/pull/10707)** — fix(tools): accept Shorts and live URLs in YoutubeVideoLoader.
-- **[opik](https://github.com/comet-ml/opik/pull/10366)** — [NA] [SDK] fix: return None for malformed API key attributes instead of raising.
+- **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2105)** — fix(interview): keep trailing blank context in spec patches when header counts require it.
+- **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2103)** — fix(config): own-property preset resolution for prototype-named presets.
+- **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2097)** — fix(cli): recognise local checkouts whose package.json starts with a UTF-8 BOM.
+- **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2090)** — fix(tool-loop-guard): don't treat a tool named "constructor" as exempt.
 
 Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent/pulls?q=is%3Apr+author%3Asurlymochan)**, **[OpenBot](https://github.com/nightly-labs/openbot/pulls?q=is%3Apr+author%3Asurlymochan)**, and **[strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk/pulls?q=is%3Apr+author%3Asurlymochan)**. Open pull requests are proposals, not merged features or maintainer roles.
 
