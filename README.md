@@ -80,7 +80,7 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **149** across **26** repositories.
+Merged upstream pull requests: **156** across **27** repositories.
 
 **code-yeongyu/senpi**
 
@@ -131,6 +131,12 @@ Merged upstream pull requests: **149** across **26** repositories.
 
 **alvinunreal/oh-my-opencode-slim**
 
+- [oh-my-opencode-slim#2131](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2131) fix(evals): honour trailing-* wildcard in agent_not_routed
+- [oh-my-opencode-slim#2129](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2129) fix(smartfetch): count Thai/Lao/Khmer/Myanmar letters in wordCount
+- [oh-my-opencode-slim#2119](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2119) fix(smartfetch): honor BOM when decoding fetched bodies
+- [oh-my-opencode-slim#2118](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2118) fix(config): edit the live duplicate key in JSONC writes
+- [oh-my-opencode-slim#2115](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2115) fix(redact): mask credentials containing ~ in log redaction
+- [oh-my-opencode-slim#2113](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2113) fix(interview): collapse case-variant state tags in history
 - [oh-my-opencode-slim#2109](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2109) fix(acp): keep unknown progress statuses on the fallback glyph
 - [oh-my-opencode-slim#2107](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2107) fix(interview): reject truncated hunk followed only by empty lines
 - [oh-my-opencode-slim#2105](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2105) fix(interview): keep trailing blank context in spec patches when header counts require it
@@ -248,6 +254,10 @@ Merged upstream pull requests: **149** across **26** repositories.
 - [Awesome-AI-Agents#688](https://github.com/Jenqyang/Awesome-AI-Agents/pull/688) Add OpenFlow to Tools
 - [Awesome-AI-Agents#687](https://github.com/Jenqyang/Awesome-AI-Agents/pull/687) Add OpenSwarm to Multi-Agent Task Solver Projects
 
+**ag-ui-protocol/ag-ui**
+
+- [ag-ui#3770](https://github.com/ag-ui-protocol/ag-ui/pull/3770) fix(client): strip filtered tool calls from MESSAGES_SNAPSHOT (#3769)
+
 **agno-agi/agno**
 
 - [agno#11135](https://github.com/agno-agi/agno/pull/11135) fix: report MCPTools.connect() outcome and cleanup on CancelledError
@@ -289,9 +299,8 @@ Merged upstream pull requests: **149** across **26** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (347)</summary>
+<summary>In review (355)</summary>
 
-- [ag-ui-protocol/ag-ui#3770](https://github.com/ag-ui-protocol/ag-ui/pull/3770) fix(client): strip filtered tool calls from MESSAGES_SNAPSHOT (#3769)
 - [ag-ui-protocol/ag-ui#3767](https://github.com/ag-ui-protocol/ag-ui/pull/3767) fix(client): keep own __proto__ chunk remainder through expansion
 - [ag-ui-protocol/ag-ui#3764](https://github.com/ag-ui-protocol/ag-ui/pull/3764) fix(client): copy state on intake in the legacy bridge
 - [ag-ui-protocol/ag-ui#3762](https://github.com/ag-ui-protocol/ag-ui/pull/3762) fix(core): keep distinct provider/model pairs separate in aggregateTokenUsage
@@ -317,10 +326,11 @@ Merged upstream pull requests: **149** across **26** repositories.
 - [ag-ui-protocol/ag-ui#3284](https://github.com/ag-ui-protocol/ag-ui/pull/3284) fix(adk-middleware): resume HITL confirmation in the sub-agent that asked for it (#3262)
 - [ag-ui-protocol/ag-ui#3265](https://github.com/ag-ui-protocol/ag-ui/pull/3265) fix(a2a): send agent.headers on A2A requests
 - [ag-ui-protocol/ag-ui#3258](https://github.com/ag-ui-protocol/ag-ui/pull/3258) fix(adk-middleware): filter rewound events in adk_events_to_messages
-- [ag-ui-protocol/ag-ui#3241](https://github.com/ag-ui-protocol/ag-ui/pull/3241) fix(client): give interrupts without expiresAt a bounded default expiry
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
 - [agno-agi/agno#12675](https://github.com/agno-agi/agno/pull/12675) fix: strip UTF-8 BOM in text-based knowledge readers
-- [alvinunreal/oh-my-opencode-slim#2113](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2113) fix(interview): collapse case-variant state tags in history
+- [alvinunreal/oh-my-opencode-slim#2127](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2127) fix(cli): retry slow-starting OpenCode instead of reporting it missing
+- [alvinunreal/oh-my-opencode-slim#2124](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2124) fix(council): keep __proto__ councillor through the JSONC loader
+- [alvinunreal/oh-my-opencode-slim#2121](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2121) fix(frontmatter): accept trailing whitespace on the opening delimiter
 - [alvinunreal/oh-my-opencode-slim#2111](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2111) fix(image): recognize mime casing and data-URL parameters
 - [alvinunreal/oh-my-opencode-slim#2101](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2101) fix(redact): mask URL passwords with empty user or raw @ in password
 - [alvinunreal/oh-my-opencode-slim#2099](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2099) fix(cli): only a whole --- line closes bundled-skill frontmatter
@@ -367,6 +377,14 @@ Merged upstream pull requests: **149** across **26** repositories.
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
 - [comet-ml/opik#10798](https://github.com/comet-ml/opik/pull/10798) issue-10797 SDK fix: keep attachment entity paths inside the attachments tree
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11681](https://github.com/crewAIInc/crewAI/pull/11681) fix(tools): list filesystem root in DirectoryReadTool
+- [crewAIInc/crewAI#11677](https://github.com/crewAIInc/crewAI/pull/11677) fix(knowledge): use absolute string file paths as-is
+- [crewAIInc/crewAI#11674](https://github.com/crewAIInc/crewAI/pull/11674) fix(tools): refuse non-positive line_count in FileReadTool
+- [crewAIInc/crewAI#11668](https://github.com/crewAIInc/crewAI/pull/11668) fix(knowledge): chunk CSV/JSON file content, not the dict repr
+- [crewAIInc/crewAI#11666](https://github.com/crewAIInc/crewAI/pull/11666) fix(tools): pass valid argv to missing-dependency uv installers
+- [crewAIInc/crewAI#11641](https://github.com/crewAIInc/crewAI/pull/11641) fix(tools): include table cell text in URLReadTool DOCX extraction
+- [crewAIInc/crewAI#11638](https://github.com/crewAIInc/crewAI/pull/11638) fix(cli): accept export prefix in .env during deploy validate
+- [crewAIInc/crewAI#11621](https://github.com/crewAIInc/crewAI/pull/11621) fix(events): pass state as keyword to keyword-only handlers
 - [crewAIInc/crewAI#11591](https://github.com/crewAIInc/crewAI/pull/11591) fix(serialization): apply to_serializable exclude inside nested models
 - [crewAIInc/crewAI#11584](https://github.com/crewAIInc/crewAI/pull/11584) fix(cli): parse .env with dotenv syntax so rewrites do not corrupt it
 - [crewAIInc/crewAI#11574](https://github.com/crewAIInc/crewAI/pull/11574) fix(memory): fail loudly when embedder returns wrong number of embeddings
