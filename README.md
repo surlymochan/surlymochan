@@ -80,7 +80,55 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **156** across **27** repositories.
+Merged upstream pull requests: **160** across **27** repositories.
+
+**alvinunreal/oh-my-opencode-slim**
+
+- [oh-my-opencode-slim#2137](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2137) fix(marketplace): keep prototype-named builtins out of the rename table
+- [oh-my-opencode-slim#2135](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2135) fix(interview): reversed interview_state tags are not a state block
+- [oh-my-opencode-slim#2133](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2133) fix(evals): keep transcripts paired when dropping empty trial outputs
+- [oh-my-opencode-slim#2131](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2131) fix(evals): honour trailing-* wildcard in agent_not_routed
+- [oh-my-opencode-slim#2129](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2129) fix(smartfetch): count Thai/Lao/Khmer/Myanmar letters in wordCount
+- [oh-my-opencode-slim#2119](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2119) fix(smartfetch): honor BOM when decoding fetched bodies
+- [oh-my-opencode-slim#2118](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2118) fix(config): edit the live duplicate key in JSONC writes
+- [oh-my-opencode-slim#2115](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2115) fix(redact): mask credentials containing ~ in log redaction
+- [oh-my-opencode-slim#2113](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2113) fix(interview): collapse case-variant state tags in history
+- [oh-my-opencode-slim#2109](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2109) fix(acp): keep unknown progress statuses on the fallback glyph
+- [oh-my-opencode-slim#2107](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2107) fix(interview): reject truncated hunk followed only by empty lines
+- [oh-my-opencode-slim#2105](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2105) fix(interview): keep trailing blank context in spec patches when header counts require it
+- [oh-my-opencode-slim#2103](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2103) fix(config): own-property preset resolution for prototype-named presets
+- [oh-my-opencode-slim#2097](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2097) fix(cli): recognise local checkouts whose package.json starts with a UTF-8 BOM
+- [oh-my-opencode-slim#2090](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2090) fix(tool-loop-guard): don't treat a tool named "constructor" as exempt
+- [oh-my-opencode-slim#2093](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2093) fix(frontmatter): only a whole --- line closes the block
+- [oh-my-opencode-slim#2087](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2087) fix(smartfetch): resolve relative links in fallback markdown
+- [oh-my-opencode-slim#2085](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2085) fix(smartfetch): only real meta declarations declare the charset
+- [oh-my-opencode-slim#2030](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2030) fix(compat): keep empty arguments on the cmd.exe shim command line
+- [oh-my-opencode-slim#2026](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2026) fix(config): don't resolve Object.prototype members as agent aliases
+- [oh-my-opencode-slim#2025](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2025) fix(cli): don't claim file plugin entries that only contain the package name
+- [oh-my-opencode-slim#2022](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2022) fix(paths): ignore whitespace-only/relative XDG dirs, preserve absolute paths verbatim
+- [oh-my-opencode-slim#2038](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2038) fix(package-root): read the owned manifest when it starts with a UTF-8 BOM
+- [oh-my-opencode-slim#2037](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2037) fix(tui-state): drop malformed model/session records when parsing snapshots
+- [oh-my-opencode-slim#2035](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2035) fix(config): reject whitespace-only model in provider/model IDs
+- [oh-my-opencode-slim#2034](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2034) fix(reflect): only treat whole tokens as --sessions/--last flags
+- [oh-my-opencode-slim#2029](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2029) fix(interview): locate state blocks without lowercased-copy indices
+- [oh-my-opencode-slim#2028](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2028) fix(tool-loop-guard): canonicalize dotdot-prefixed file names
+- [oh-my-opencode-slim#2027](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2027) fix(absolute-path-rescue): anchor differently-cased Windows guesses
+- [oh-my-opencode-slim#2024](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2024) fix(smartfetch): count CJK characters in wordCount
+- [oh-my-opencode-slim#2023](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2023) fix(doctor): escape env values in config strings like the loader
+- [oh-my-opencode-slim#2019](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2019) fix(frontmatter): parse frontmatter after a UTF-8 BOM
+- [oh-my-opencode-slim#2015](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2015) fix(config): trim list-filter entries so exclusions cannot fail open
+- [oh-my-opencode-slim#2012](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2012) fix(redact): mask authorization credentials regardless of scheme case
+- [oh-my-opencode-slim#2011](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2011) fix(smartfetch): parse quoted and RFC 8187 Content-Disposition filenames
+- [oh-my-opencode-slim#2010](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2010) fix(smartfetch): don't extract headings from fenced code blocks
+- [oh-my-opencode-slim#2007](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2007) fix(interview): apply LF patches to a CRLF spec body
+- [oh-my-opencode-slim#2004](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2004) fix(redact): do not read host:port URLs with @ in path as credentials
+- [oh-my-opencode-slim#2005](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2005) fix(interview): treat an empty patch line as blank context
+- [oh-my-opencode-slim#2003](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2003) fix(skills): exclusions win regardless of list order
+- [oh-my-opencode-slim#2002](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2002) fix(companion): attach the desktop service host so the Companion spawns
+- [oh-my-opencode-slim#2000](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2000) fix(test): skip chmod-based failure tests when run as root
+- [oh-my-opencode-slim#1939](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1939) fix(fallback): fall back to live chains when a pinned snapshot has no chain for the agent (#1927)
+- [oh-my-opencode-slim#1932](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1932) fix(fallback): classify the claude-agent weekly subscription limit as failover-eligible (#1918)
+- [oh-my-opencode-slim#1931](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1931) fix(v2): admit a moved child session via its parent directory (#1915)
 
 **code-yeongyu/senpi**
 
@@ -128,51 +176,6 @@ Merged upstream pull requests: **156** across **27** repositories.
 - [senpi#5614](https://github.com/code-yeongyu/senpi/pull/5614) test(coding-agent): run source compile cache teardown even when assertions fail
 - [senpi#5269](https://github.com/code-yeongyu/senpi/pull/5269) fix(retry-fallback): a 503 whose body says "Billing Scope" is not an account usage limit
 - [senpi#5203](https://github.com/code-yeongyu/senpi/pull/5203) fix(coding-agent): weight CJK text in compaction cut-point budgets
-
-**alvinunreal/oh-my-opencode-slim**
-
-- [oh-my-opencode-slim#2131](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2131) fix(evals): honour trailing-* wildcard in agent_not_routed
-- [oh-my-opencode-slim#2129](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2129) fix(smartfetch): count Thai/Lao/Khmer/Myanmar letters in wordCount
-- [oh-my-opencode-slim#2119](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2119) fix(smartfetch): honor BOM when decoding fetched bodies
-- [oh-my-opencode-slim#2118](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2118) fix(config): edit the live duplicate key in JSONC writes
-- [oh-my-opencode-slim#2115](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2115) fix(redact): mask credentials containing ~ in log redaction
-- [oh-my-opencode-slim#2113](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2113) fix(interview): collapse case-variant state tags in history
-- [oh-my-opencode-slim#2109](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2109) fix(acp): keep unknown progress statuses on the fallback glyph
-- [oh-my-opencode-slim#2107](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2107) fix(interview): reject truncated hunk followed only by empty lines
-- [oh-my-opencode-slim#2105](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2105) fix(interview): keep trailing blank context in spec patches when header counts require it
-- [oh-my-opencode-slim#2103](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2103) fix(config): own-property preset resolution for prototype-named presets
-- [oh-my-opencode-slim#2097](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2097) fix(cli): recognise local checkouts whose package.json starts with a UTF-8 BOM
-- [oh-my-opencode-slim#2090](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2090) fix(tool-loop-guard): don't treat a tool named "constructor" as exempt
-- [oh-my-opencode-slim#2093](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2093) fix(frontmatter): only a whole --- line closes the block
-- [oh-my-opencode-slim#2087](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2087) fix(smartfetch): resolve relative links in fallback markdown
-- [oh-my-opencode-slim#2085](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2085) fix(smartfetch): only real meta declarations declare the charset
-- [oh-my-opencode-slim#2030](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2030) fix(compat): keep empty arguments on the cmd.exe shim command line
-- [oh-my-opencode-slim#2026](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2026) fix(config): don't resolve Object.prototype members as agent aliases
-- [oh-my-opencode-slim#2025](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2025) fix(cli): don't claim file plugin entries that only contain the package name
-- [oh-my-opencode-slim#2022](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2022) fix(paths): ignore whitespace-only/relative XDG dirs, preserve absolute paths verbatim
-- [oh-my-opencode-slim#2038](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2038) fix(package-root): read the owned manifest when it starts with a UTF-8 BOM
-- [oh-my-opencode-slim#2037](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2037) fix(tui-state): drop malformed model/session records when parsing snapshots
-- [oh-my-opencode-slim#2035](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2035) fix(config): reject whitespace-only model in provider/model IDs
-- [oh-my-opencode-slim#2034](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2034) fix(reflect): only treat whole tokens as --sessions/--last flags
-- [oh-my-opencode-slim#2029](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2029) fix(interview): locate state blocks without lowercased-copy indices
-- [oh-my-opencode-slim#2028](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2028) fix(tool-loop-guard): canonicalize dotdot-prefixed file names
-- [oh-my-opencode-slim#2027](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2027) fix(absolute-path-rescue): anchor differently-cased Windows guesses
-- [oh-my-opencode-slim#2024](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2024) fix(smartfetch): count CJK characters in wordCount
-- [oh-my-opencode-slim#2023](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2023) fix(doctor): escape env values in config strings like the loader
-- [oh-my-opencode-slim#2019](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2019) fix(frontmatter): parse frontmatter after a UTF-8 BOM
-- [oh-my-opencode-slim#2015](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2015) fix(config): trim list-filter entries so exclusions cannot fail open
-- [oh-my-opencode-slim#2012](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2012) fix(redact): mask authorization credentials regardless of scheme case
-- [oh-my-opencode-slim#2011](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2011) fix(smartfetch): parse quoted and RFC 8187 Content-Disposition filenames
-- [oh-my-opencode-slim#2010](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2010) fix(smartfetch): don't extract headings from fenced code blocks
-- [oh-my-opencode-slim#2007](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2007) fix(interview): apply LF patches to a CRLF spec body
-- [oh-my-opencode-slim#2004](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2004) fix(redact): do not read host:port URLs with @ in path as credentials
-- [oh-my-opencode-slim#2005](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2005) fix(interview): treat an empty patch line as blank context
-- [oh-my-opencode-slim#2003](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2003) fix(skills): exclusions win regardless of list order
-- [oh-my-opencode-slim#2002](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2002) fix(companion): attach the desktop service host so the Companion spawns
-- [oh-my-opencode-slim#2000](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2000) fix(test): skip chmod-based failure tests when run as root
-- [oh-my-opencode-slim#1939](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1939) fix(fallback): fall back to live chains when a pinned snapshot has no chain for the agent (#1927)
-- [oh-my-opencode-slim#1932](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1932) fix(fallback): classify the claude-agent weekly subscription limit as failover-eligible (#1918)
-- [oh-my-opencode-slim#1931](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1931) fix(v2): admit a moved child session via its parent directory (#1915)
 
 **code-yeongyu/oh-my-openagent**
 
@@ -249,14 +252,15 @@ Merged upstream pull requests: **156** across **27** repositories.
 - [openbot#2576](https://github.com/openbot-hub/openbot/pull/2576) Keep emoji whole when a Live Activity cuts a code span
 - [openbot#2578](https://github.com/openbot-hub/openbot/pull/2578) Report an MCP sign-in that cannot start
 
+**ag-ui-protocol/ag-ui**
+
+- [ag-ui#3340](https://github.com/ag-ui-protocol/ag-ui/pull/3340) fix(kotlin): publish deep state without recursive StateFlow equality
+- [ag-ui#3770](https://github.com/ag-ui-protocol/ag-ui/pull/3770) fix(client): strip filtered tool calls from MESSAGES_SNAPSHOT (#3769)
+
 **Jenqyang/Awesome-AI-Agents**
 
 - [Awesome-AI-Agents#688](https://github.com/Jenqyang/Awesome-AI-Agents/pull/688) Add OpenFlow to Tools
 - [Awesome-AI-Agents#687](https://github.com/Jenqyang/Awesome-AI-Agents/pull/687) Add OpenSwarm to Multi-Agent Task Solver Projects
-
-**ag-ui-protocol/ag-ui**
-
-- [ag-ui#3770](https://github.com/ag-ui-protocol/ag-ui/pull/3770) fix(client): strip filtered tool calls from MESSAGES_SNAPSHOT (#3769)
 
 **agno-agi/agno**
 
@@ -299,7 +303,7 @@ Merged upstream pull requests: **156** across **27** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (355)</summary>
+<summary>In review (360)</summary>
 
 - [ag-ui-protocol/ag-ui#3767](https://github.com/ag-ui-protocol/ag-ui/pull/3767) fix(client): keep own __proto__ chunk remainder through expansion
 - [ag-ui-protocol/ag-ui#3764](https://github.com/ag-ui-protocol/ag-ui/pull/3764) fix(client): copy state on intake in the legacy bridge
@@ -315,7 +319,6 @@ Merged upstream pull requests: **156** across **27** repositories.
 - [ag-ui-protocol/ag-ui#3362](https://github.com/ag-ui-protocol/ag-ui/pull/3362) fix(adk-middleware): key text-less tool-call history messages by the first tool call id (#3254)
 - [ag-ui-protocol/ag-ui#3349](https://github.com/ag-ui-protocol/ag-ui/pull/3349) fix(adk-middleware): emit backend tool calls arriving with an LRO call (#3300)
 - [ag-ui-protocol/ag-ui#3341](https://github.com/ag-ui-protocol/ag-ui/pull/3341) fix(langgraph): translate CopilotKit emit events to AG-UI events (#1364)
-- [ag-ui-protocol/ag-ui#3340](https://github.com/ag-ui-protocol/ag-ui/pull/3340) fix(kotlin): publish deep state without recursive StateFlow equality
 - [ag-ui-protocol/ag-ui#3339](https://github.com/ag-ui-protocol/ag-ui/pull/3339) docs(langgraph): fix stale dojo run instructions
 - [ag-ui-protocol/ag-ui#3336](https://github.com/ag-ui-protocol/ag-ui/pull/3336) fix(dojo): make mobile chat drag-to-close reachable
 - [ag-ui-protocol/ag-ui#3335](https://github.com/ag-ui-protocol/ag-ui/pull/3335) issue-892 fix(langgraph): pass frontend tools to the model in create_agent() graphs
@@ -328,6 +331,8 @@ Merged upstream pull requests: **156** across **27** repositories.
 - [ag-ui-protocol/ag-ui#3258](https://github.com/ag-ui-protocol/ag-ui/pull/3258) fix(adk-middleware): filter rewound events in adk_events_to_messages
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
 - [agno-agi/agno#12675](https://github.com/agno-agi/agno/pull/12675) fix: strip UTF-8 BOM in text-based knowledge readers
+- [alvinunreal/oh-my-opencode-slim#2141](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2141) fix(question-timeout): state the configured timeout exactly in the auto-answer
+- [alvinunreal/oh-my-opencode-slim#2139](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2139) fix(marketplace): resolve XDG_DATA_HOME verbatim like other consumers
 - [alvinunreal/oh-my-opencode-slim#2127](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2127) fix(cli): retry slow-starting OpenCode instead of reporting it missing
 - [alvinunreal/oh-my-opencode-slim#2124](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2124) fix(council): keep __proto__ councillor through the JSONC loader
 - [alvinunreal/oh-my-opencode-slim#2121](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2121) fix(frontmatter): accept trailing whitespace on the opening delimiter
@@ -375,8 +380,12 @@ Merged upstream pull requests: **156** across **27** repositories.
 - [code-yeongyu/senpi#8547](https://github.com/code-yeongyu/senpi/pull/8547) fix(coding-agent): title the process with APP_COMMAND so OSC 7577 resume reports match
 - [code-yeongyu/senpi#6503](https://github.com/code-yeongyu/senpi/pull/6503) fix(ai): decode JSON-encoded tool arguments for Records, typeless unions and protocol-validated schemas
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
+- [comet-ml/opik#10939](https://github.com/comet-ml/opik/pull/10939) issue-10936 SDK fix: treat non-finite token counts in unknown-provider usage as missing
 - [comet-ml/opik#10798](https://github.com/comet-ml/opik/pull/10798) issue-10797 SDK fix: keep attachment entity paths inside the attachments tree
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11738](https://github.com/crewAIInc/crewAI/pull/11738) fix(tools): keep empty directories in FileCompressorTool zip archives
+- [crewAIInc/crewAI#11727](https://github.com/crewAIInc/crewAI/pull/11727) fix(rag): match file extensions case-insensitively
+- [crewAIInc/crewAI#11722](https://github.com/crewAIInc/crewAI/pull/11722) fix(cli): keep the multi-select cursor off separator rows
 - [crewAIInc/crewAI#11681](https://github.com/crewAIInc/crewAI/pull/11681) fix(tools): list filesystem root in DirectoryReadTool
 - [crewAIInc/crewAI#11677](https://github.com/crewAIInc/crewAI/pull/11677) fix(knowledge): use absolute string file paths as-is
 - [crewAIInc/crewAI#11674](https://github.com/crewAIInc/crewAI/pull/11674) fix(tools): refuse non-positive line_count in FileReadTool
