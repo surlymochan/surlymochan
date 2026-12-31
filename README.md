@@ -80,10 +80,12 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **160** across **27** repositories.
+Merged upstream pull requests: **163** across **27** repositories.
 
 **alvinunreal/oh-my-opencode-slim**
 
+- [oh-my-opencode-slim#2146](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2146) fix(smartfetch): respect the docs.rs label boundary in isDocsLikeUrl
+- [oh-my-opencode-slim#2141](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2141) fix(question-timeout): state the configured timeout exactly in the auto-answer
 - [oh-my-opencode-slim#2137](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2137) fix(marketplace): keep prototype-named builtins out of the rename table
 - [oh-my-opencode-slim#2135](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2135) fix(interview): reversed interview_state tags are not a state block
 - [oh-my-opencode-slim#2133](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2133) fix(evals): keep transcripts paired when dropping empty trial outputs
@@ -234,6 +236,7 @@ Merged upstream pull requests: **160** across **27** repositories.
 
 **comet-ml/opik**
 
+- [opik#10939](https://github.com/comet-ml/opik/pull/10939) issue-10936 SDK fix: treat non-finite token counts in unknown-provider usage as missing
 - [opik#10366](https://github.com/comet-ml/opik/pull/10366) NA SDK fix: return None for malformed API key attributes instead of raising
 - [opik#9320](https://github.com/comet-ml/opik/pull/9320) issue-9069 SDK fix: keep function calls and all text in streamed Gemini traces
 - [opik#9278](https://github.com/comet-ml/opik/pull/9278) issue-8590 SDK fix: accept repeated identical JSON objects in TS LLM-judge parser
@@ -303,7 +306,7 @@ Merged upstream pull requests: **160** across **27** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (360)</summary>
+<summary>In review (363)</summary>
 
 - [ag-ui-protocol/ag-ui#3767](https://github.com/ag-ui-protocol/ag-ui/pull/3767) fix(client): keep own __proto__ chunk remainder through expansion
 - [ag-ui-protocol/ag-ui#3764](https://github.com/ag-ui-protocol/ag-ui/pull/3764) fix(client): copy state on intake in the legacy bridge
@@ -331,7 +334,10 @@ Merged upstream pull requests: **160** across **27** repositories.
 - [ag-ui-protocol/ag-ui#3258](https://github.com/ag-ui-protocol/ag-ui/pull/3258) fix(adk-middleware): filter rewound events in adk_events_to_messages
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
 - [agno-agi/agno#12675](https://github.com/agno-agi/agno/pull/12675) fix: strip UTF-8 BOM in text-based knowledge readers
-- [alvinunreal/oh-my-opencode-slim#2141](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2141) fix(question-timeout): state the configured timeout exactly in the auto-answer
+- [alvinunreal/oh-my-opencode-slim#2154](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2154) fix(smartfetch): ignore a trailing root dot in docs-host matching
+- [alvinunreal/oh-my-opencode-slim#2152](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2152) fix(image-routing): bound the model-catalog wait in modelAcceptsImageInput
+- [alvinunreal/oh-my-opencode-slim#2150](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2150) fix(event-scope): keep Windows drive root distinct from drive-relative
+- [alvinunreal/oh-my-opencode-slim#2148](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2148) fix(paths): resolve OPENCODE_CONFIG_DIR verbatim like the XDG dirs
 - [alvinunreal/oh-my-opencode-slim#2139](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2139) fix(marketplace): resolve XDG_DATA_HOME verbatim like other consumers
 - [alvinunreal/oh-my-opencode-slim#2127](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2127) fix(cli): retry slow-starting OpenCode instead of reporting it missing
 - [alvinunreal/oh-my-opencode-slim#2124](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2124) fix(council): keep __proto__ councillor through the JSONC loader
@@ -380,9 +386,9 @@ Merged upstream pull requests: **160** across **27** repositories.
 - [code-yeongyu/senpi#8547](https://github.com/code-yeongyu/senpi/pull/8547) fix(coding-agent): title the process with APP_COMMAND so OSC 7577 resume reports match
 - [code-yeongyu/senpi#6503](https://github.com/code-yeongyu/senpi/pull/6503) fix(ai): decode JSON-encoded tool arguments for Records, typeless unions and protocol-validated schemas
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
-- [comet-ml/opik#10939](https://github.com/comet-ml/opik/pull/10939) issue-10936 SDK fix: treat non-finite token counts in unknown-provider usage as missing
 - [comet-ml/opik#10798](https://github.com/comet-ml/opik/pull/10798) issue-10797 SDK fix: keep attachment entity paths inside the attachments tree
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11780](https://github.com/crewAIInc/crewAI/pull/11780) fix(tools): refuse out-of-range line window in FileReadTool
 - [crewAIInc/crewAI#11738](https://github.com/crewAIInc/crewAI/pull/11738) fix(tools): keep empty directories in FileCompressorTool zip archives
 - [crewAIInc/crewAI#11727](https://github.com/crewAIInc/crewAI/pull/11727) fix(rag): match file extensions case-insensitively
 - [crewAIInc/crewAI#11722](https://github.com/crewAIInc/crewAI/pull/11722) fix(cli): keep the multi-select cursor off separator rows
