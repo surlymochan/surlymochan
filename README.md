@@ -80,10 +80,13 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **163** across **27** repositories.
+Merged upstream pull requests: **166** across **27** repositories.
 
 **alvinunreal/oh-my-opencode-slim**
 
+- [oh-my-opencode-slim#2169](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2169) fix(evals): don't treat prototype-named tools as reads in references_read
+- [oh-my-opencode-slim#2158](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2158) fix(skills): record __proto__ skill permissions as own entries
+- [oh-my-opencode-slim#2154](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2154) fix(smartfetch): ignore a trailing root dot in docs-host matching
 - [oh-my-opencode-slim#2146](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2146) fix(smartfetch): respect the docs.rs label boundary in isDocsLikeUrl
 - [oh-my-opencode-slim#2141](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2141) fix(question-timeout): state the configured timeout exactly in the auto-answer
 - [oh-my-opencode-slim#2137](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2137) fix(marketplace): keep prototype-named builtins out of the rename table
@@ -306,7 +309,7 @@ Merged upstream pull requests: **163** across **27** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (363)</summary>
+<summary>In review (372)</summary>
 
 - [ag-ui-protocol/ag-ui#3767](https://github.com/ag-ui-protocol/ag-ui/pull/3767) fix(client): keep own __proto__ chunk remainder through expansion
 - [ag-ui-protocol/ag-ui#3764](https://github.com/ag-ui-protocol/ag-ui/pull/3764) fix(client): copy state on intake in the legacy bridge
@@ -334,7 +337,11 @@ Merged upstream pull requests: **163** across **27** repositories.
 - [ag-ui-protocol/ag-ui#3258](https://github.com/ag-ui-protocol/ag-ui/pull/3258) fix(adk-middleware): filter rewound events in adk_events_to_messages
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
 - [agno-agi/agno#12675](https://github.com/agno-agi/agno/pull/12675) fix: strip UTF-8 BOM in text-based knowledge readers
-- [alvinunreal/oh-my-opencode-slim#2154](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2154) fix(smartfetch): ignore a trailing root dot in docs-host matching
+- [alvinunreal/oh-my-opencode-slim#2167](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2167) fix(logger): treat a blank OPENCODE_LOG_DIR as unset
+- [alvinunreal/oh-my-opencode-slim#2166](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2166) fix(config): keep inherited council prompt and variant on model-only override
+- [alvinunreal/oh-my-opencode-slim#2163](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2163) fix(smartfetch): collapse CRLF and whitespace-only blank runs
+- [alvinunreal/oh-my-opencode-slim#2161](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2161) fix(frontmatter): parse empty blocks and keep __proto__ keys
+- [alvinunreal/oh-my-opencode-slim#2156](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2156) fix(smartfetch): decode RFC 8187 filename* in its declared charset
 - [alvinunreal/oh-my-opencode-slim#2152](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2152) fix(image-routing): bound the model-catalog wait in modelAcceptsImageInput
 - [alvinunreal/oh-my-opencode-slim#2150](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2150) fix(event-scope): keep Windows drive root distinct from drive-relative
 - [alvinunreal/oh-my-opencode-slim#2148](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2148) fix(paths): resolve OPENCODE_CONFIG_DIR verbatim like the XDG dirs
@@ -386,8 +393,14 @@ Merged upstream pull requests: **163** across **27** repositories.
 - [code-yeongyu/senpi#8547](https://github.com/code-yeongyu/senpi/pull/8547) fix(coding-agent): title the process with APP_COMMAND so OSC 7577 resume reports match
 - [code-yeongyu/senpi#6503](https://github.com/code-yeongyu/senpi/pull/6503) fix(ai): decode JSON-encoded tool arguments for Records, typeless unions and protocol-validated schemas
 - [code-yeongyu/senpi#6103](https://github.com/code-yeongyu/senpi/pull/6103) fix(fmt): resolve bun without a shell so spaced paths stay one argument; fix stale releasability comment (#5599)
+- [comet-ml/opik#10985](https://github.com/comet-ml/opik/pull/10985) issue-10943 SDK fix: keep normalized dashboard widgets inside the grid
 - [comet-ml/opik#10798](https://github.com/comet-ml/opik/pull/10798) issue-10797 SDK fix: keep attachment entity paths inside the attachments tree
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11834](https://github.com/crewAIInc/crewAI/pull/11834) fix(tools): label local images with their real media type in VisionTool and OCRTool
+- [crewAIInc/crewAI#11830](https://github.com/crewAIInc/crewAI/pull/11830) fix(tools): tolerate null fields in Brave search responses
+- [crewAIInc/crewAI#11827](https://github.com/crewAIInc/crewAI/pull/11827) fix(cli): reject NaN/Infinity constants in --inputs JSON
+- [crewAIInc/crewAI#11824](https://github.com/crewAIInc/crewAI/pull/11824) fix(tools): refuse blank objective/search_queries in ParallelSearchTool
+- [crewAIInc/crewAI#11808](https://github.com/crewAIInc/crewAI/pull/11808) fix(tools): keep Serply web search query off the tool instance
 - [crewAIInc/crewAI#11780](https://github.com/crewAIInc/crewAI/pull/11780) fix(tools): refuse out-of-range line window in FileReadTool
 - [crewAIInc/crewAI#11738](https://github.com/crewAIInc/crewAI/pull/11738) fix(tools): keep empty directories in FileCompressorTool zip archives
 - [crewAIInc/crewAI#11727](https://github.com/crewAIInc/crewAI/pull/11727) fix(rag): match file extensions case-insensitively
@@ -646,7 +659,6 @@ Merged upstream pull requests: **163** across **27** repositories.
 - [NousResearch/hermes-agent#141743](https://github.com/NousResearch/hermes-agent/pull/141743) fix(desktop): resolve remote previews without local filesystem state
 - [NousResearch/hermes-agent#141739](https://github.com/NousResearch/hermes-agent/pull/141739) fix(sessions): omit hidden context from prompt-only exports
 - [NousResearch/hermes-agent#139572](https://github.com/NousResearch/hermes-agent/pull/139572) fix(doctor): fail when gateway process or A2A port is down
-- [NousResearch/hermes-agent#135709](https://github.com/NousResearch/hermes-agent/pull/135709) fix(dingtalk): ship python-socks so the stream websocket can use a SOCKS proxy
 - [openbot-hub/openbot#4383](https://github.com/openbot-hub/openbot/pull/4383) test(auth-api): refuse two account migrations with the same number
 - [openbot-hub/openbot#4382](https://github.com/openbot-hub/openbot/pull/4382) fix(dev): run the pre-commit checks when OpenBot is in a subdirectory
 - [openbot-hub/openbot#4381](https://github.com/openbot-hub/openbot/pull/4381) fix(dev): bind the dev stack to loopback unless --lan is passed
