@@ -80,10 +80,12 @@ Currently contributing fixes to **[oh-my-openagent](https://github.com/code-yeon
 <summary>Contribution history & open pull requests</summary>
 
 <!-- CONTRIB:START -->
-Merged upstream pull requests: **166** across **27** repositories.
+Merged upstream pull requests: **168** across **27** repositories.
 
 **alvinunreal/oh-my-opencode-slim**
 
+- [oh-my-opencode-slim#2175](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2175) fix(evals): fail cases with no assertions instead of vacuously passing
+- [oh-my-opencode-slim#2171](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2171) fix(evals): don't pass files_modified on an empty target value
 - [oh-my-opencode-slim#2169](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2169) fix(evals): don't treat prototype-named tools as reads in references_read
 - [oh-my-opencode-slim#2158](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2158) fix(skills): record __proto__ skill permissions as own entries
 - [oh-my-opencode-slim#2154](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2154) fix(smartfetch): ignore a trailing root dot in docs-host matching
@@ -309,7 +311,7 @@ Merged upstream pull requests: **166** across **27** repositories.
 - [harness-sdk#5504](https://github.com/strands-agents/harness-sdk/pull/5504) fix(models): port strict schema transform fixes from TS
 
 <details>
-<summary>In review (372)</summary>
+<summary>In review (380)</summary>
 
 - [ag-ui-protocol/ag-ui#3767](https://github.com/ag-ui-protocol/ag-ui/pull/3767) fix(client): keep own __proto__ chunk remainder through expansion
 - [ag-ui-protocol/ag-ui#3764](https://github.com/ag-ui-protocol/ag-ui/pull/3764) fix(client): copy state on intake in the legacy bridge
@@ -337,6 +339,9 @@ Merged upstream pull requests: **166** across **27** repositories.
 - [ag-ui-protocol/ag-ui#3258](https://github.com/ag-ui-protocol/ag-ui/pull/3258) fix(adk-middleware): filter rewound events in adk_events_to_messages
 - [ag-ui-protocol/ag-ui#3235](https://github.com/ag-ui-protocol/ag-ui/pull/3235) fix(mastra): stream frontend tool answers under the stored message's continuation id
 - [agno-agi/agno#12675](https://github.com/agno-agi/agno/pull/12675) fix: strip UTF-8 BOM in text-based knowledge readers
+- [alvinunreal/oh-my-opencode-slim#2179](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2179) fix(interview): reject malformed days window on GET /api/sessions
+- [alvinunreal/oh-my-opencode-slim#2177](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2177) fix(companion): resolve XDG_DATA_HOME verbatim like other consumers
+- [alvinunreal/oh-my-opencode-slim#2173](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2173) fix(evals): reject malformed count assertion specs instead of passing
 - [alvinunreal/oh-my-opencode-slim#2167](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2167) fix(logger): treat a blank OPENCODE_LOG_DIR as unset
 - [alvinunreal/oh-my-opencode-slim#2166](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2166) fix(config): keep inherited council prompt and variant on model-only override
 - [alvinunreal/oh-my-opencode-slim#2163](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2163) fix(smartfetch): collapse CRLF and whitespace-only blank runs
@@ -396,6 +401,11 @@ Merged upstream pull requests: **166** across **27** repositories.
 - [comet-ml/opik#10985](https://github.com/comet-ml/opik/pull/10985) issue-10943 SDK fix: keep normalized dashboard widgets inside the grid
 - [comet-ml/opik#10798](https://github.com/comet-ml/opik/pull/10798) issue-10797 SDK fix: keep attachment entity paths inside the attachments tree
 - [comet-ml/opik#9498](https://github.com/comet-ml/opik/pull/9498) issue-7848 SDK fix: fail loud on conflicting JSON objects in LLM-judge parsing
+- [crewAIInc/crewAI#11870](https://github.com/crewAIInc/crewAI/pull/11870) fix(tools): validate SerperDevTool n_results
+- [crewAIInc/crewAI#11866](https://github.com/crewAIInc/crewAI/pull/11866) fix(tools): validate TavilySearchTool numeric configuration
+- [crewAIInc/crewAI#11860](https://github.com/crewAIInc/crewAI/pull/11860) fix(tools): validate DatabricksQueryTool row_limit and honor 0
+- [crewAIInc/crewAI#11858](https://github.com/crewAIInc/crewAI/pull/11858) fix(tools): reject a blank ArxivPaperTool search_query before fetching
+- [crewAIInc/crewAI#11856](https://github.com/crewAIInc/crewAI/pull/11856) fix(tools): reject a blank DallETool image description before building the client
 - [crewAIInc/crewAI#11834](https://github.com/crewAIInc/crewAI/pull/11834) fix(tools): label local images with their real media type in VisionTool and OCRTool
 - [crewAIInc/crewAI#11830](https://github.com/crewAIInc/crewAI/pull/11830) fix(tools): tolerate null fields in Brave search responses
 - [crewAIInc/crewAI#11827](https://github.com/crewAIInc/crewAI/pull/11827) fix(cli): reject NaN/Infinity constants in --inputs JSON
